@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "note": "Re-verified 16 steps: the homes, farm, robot, certificate and operating steps, the specialist studies, the transformer lead time and the GPU letter-of-intent, server quote and server order steps; the letter-of-intent step now also cites Bargo's H200 rents because today's plan switched to H200 servers. No durations or statuses changed: at today's lead times the investment decision falls on 1 July 2028 and energisation on 15 September 2029, with everything operating by 20 October 2029.",
+  "updated": "2026-11-29",
+  "note": "No material changes today: re-verified 12 steps, from the survey, concept, DA lodgement and decision (MidCoast still has no local planning panel) through construction certificates, battery and module orders, the PIC, beekeeper and egg registrations, the energy offtake and the Vast.ai certified data centre listing. At today's lead times the investment decision falls on 2 July 2028 and energisation on 16 September 2029, with everything operating by 21 October 2029.",
   "startDate": null,
   "steps": [
     {
@@ -77,7 +77,7 @@
           "date": "19 Oct 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "concept",
@@ -96,7 +96,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "pre-da",
@@ -178,7 +178,7 @@
           "date": "1 Mar 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "da-determined",
@@ -203,7 +203,7 @@
           "date": "28 Oct 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "ee-register",
@@ -616,7 +616,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "pv-order",
@@ -637,7 +637,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "dc-order",
@@ -743,7 +743,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "pic",
@@ -766,7 +766,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "bees",
@@ -794,7 +794,7 @@
           "date": "2026-27"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "egg-licence",
@@ -817,7 +817,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "site-works",
@@ -1033,7 +1033,7 @@
           "date": "16-20 Nov 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "dc-build",
@@ -1127,7 +1127,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-29"
     },
     {
       "id": "homestead-lease",
