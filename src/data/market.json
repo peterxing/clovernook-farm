@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:24:46.234Z",
+  "updated": "2026-11-29T22:31:48.973Z",
   "fx": {
     "ok": true,
     "usdAud": 1.5013,
@@ -12,9 +12,9 @@
     "ok": true,
     "models": {
       "B300": {
-        "p25": 9.939,
-        "median": 10.501,
-        "n": 8,
+        "p25": 9.376,
+        "median": 9.94,
+        "n": 20,
         "hist": [
           {
             "date": "2026-10-27",
@@ -59,21 +59,21 @@
           {
             "date": "2026-11-29",
             "p25": 9.939
+          },
+          {
+            "date": "2026-11-30",
+            "p25": 9.376
           }
         ],
-        "p25s": 9.939,
-        "ratio": 1,
+        "p25s": 9.651,
+        "ratio": 0.971,
         "anchorKey": "6.5|9.939"
       },
       "B200": {
-        "p25": 8.277,
+        "p25": 8.739,
         "median": 9.689,
-        "n": 15,
+        "n": 20,
         "hist": [
-          {
-            "date": "2026-11-15",
-            "p25": 8.751
-          },
           {
             "date": "2026-11-16",
             "p25": 8.751
@@ -125,21 +125,21 @@
           {
             "date": "2026-11-29",
             "p25": 8.277
+          },
+          {
+            "date": "2026-11-30",
+            "p25": 8.739
           }
         ],
-        "p25s": 7.502,
-        "ratio": 0.8574,
+        "p25s": 8.277,
+        "ratio": 0.9003,
         "anchorKey": "5|8.75"
       },
       "H200": {
-        "p25": 3.869,
-        "median": 4.201,
-        "n": 53,
+        "p25": 3.987,
+        "median": 4.387,
+        "n": 68,
         "hist": [
-          {
-            "date": "2026-11-16",
-            "p25": 4.136
-          },
           {
             "date": "2026-11-17",
             "p25": 3.817
@@ -191,6 +191,10 @@
           {
             "date": "2026-11-29",
             "p25": 3.869
+          },
+          {
+            "date": "2026-11-30",
+            "p25": 3.987
           }
         ],
         "p25s": 4.001,
@@ -198,14 +202,10 @@
         "anchorKey": "3.8|3.736"
       },
       "RTXPRO6000": {
-        "p25": 1.456,
+        "p25": 1.468,
         "median": 1.601,
-        "n": 120,
+        "n": 128,
         "hist": [
-          {
-            "date": "2026-11-16",
-            "p25": 1.47
-          },
           {
             "date": "2026-11-17",
             "p25": 1.453
@@ -257,21 +257,21 @@
           {
             "date": "2026-11-29",
             "p25": 1.456
+          },
+          {
+            "date": "2026-11-30",
+            "p25": 1.468
           }
         ],
-        "p25s": 1.467,
-        "ratio": 1.0997,
+        "p25s": 1.468,
+        "ratio": 1.1004,
         "anchorKey": "1.9|1.334"
       },
       "L40S": {
-        "p25": 0.601,
-        "median": 0.735,
-        "n": 35,
+        "p25": 0.575,
+        "median": 0.734,
+        "n": 36,
         "hist": [
-          {
-            "date": "2026-11-16",
-            "p25": 0.534
-          },
           {
             "date": "2026-11-17",
             "p25": 0.774
@@ -323,6 +323,10 @@
           {
             "date": "2026-11-29",
             "p25": 0.601
+          },
+          {
+            "date": "2026-11-30",
+            "p25": 0.575
           }
         ],
         "p25s": 0.535,
@@ -330,14 +334,14 @@
         "anchorKey": "0.75|0.467"
       }
     },
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "source": "Vast.ai marketplace, rentable on-demand offers (US$/GPU-hr; 7-day median of the lower quartile, ≥8 offers)",
     "url": "https://vast.ai/pricing"
   },
   "solarModule": {
     "ok": true,
     "usdPerW": 0.114,
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "source": "InfoLink spot price, TOPCon module (USD/W, average)",
     "url": "https://www.infolink-group.com/spot-price/en/"
   },
@@ -414,7 +418,7 @@
       "priceUsd": 20000,
       "monthlyUsd": 499
     },
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "source": "Unitree store and 1X order page (list prices, US$)",
     "url": "https://shop.unitree.com/collections/humanoid-robot"
   },
@@ -424,15 +428,17 @@
     "week": "16 - 20 November 2026",
     "date": "2026-11-29",
     "source": "Ecovantage weekly certificate market update (LGC spot)",
-    "url": "https://www.ecovantage.com.au/energy-certificate-market-update/"
+    "url": "https://www.ecovantage.com.au/energy-certificate-market-update/",
+    "stale": true,
+    "error": "LGC section not found"
   },
   "nem": {
     "ok": true,
-    "mean30": 99.71,
-    "mean365": 80.44,
-    "negShare365": 0.0551,
-    "through": "2026-11-28",
-    "date": "2026-11-28",
+    "mean30": 100,
+    "mean365": 80.55,
+    "negShare365": 0.0542,
+    "through": "2026-11-29",
+    "date": "2026-11-29",
     "source": "AEMO NSW1 5-minute prices",
     "url": "https://aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem/aggregated-data"
   }
