@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "note": "No material changes today. GPU anchors stay (Ornn's 27 Nov settlements: H200 up 10% in a week but only 5% over 30 days, B300 down 6% in a week; Bargo unchanged since 15 Nov; Gatewell's board prices unchanged on 27 Nov), the LGC fallback stays at A$7.25 because Ecovantage hasn't published the 23-27 Nov week, and XPENG says IRON will cost about as much as an electric vehicle but has given no figure.",
+  "updated": "2026-11-30",
+  "note": "Updated the LGC fallback to Ecovantage's 23-27 Nov close of A$7.30 (up A$0.05; Cal 27 A$7.65, Cal 28 A$7.00), because the live LGC feed failed again on this week's wording. GPU anchors stay: Ornn's H200 settlement rose 19% in a week to US$7.13 (28 Nov), but Vast.ai H200 asks are up only about 7%, which the live index already carries, and Gatewell's 8-GPU board prices were unchanged on 28 Nov.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -81,12 +81,12 @@
     }
   },
   "lgc": {
-    "price": 7.25,
-    "date": "2026-11-20",
+    "price": 7.3,
+    "date": "2026-11-25",
     "source": {
       "title": "Ecovantage weekly market update",
       "url": "https://www.ecovantage.com.au/energy-certificate-market-update/",
-      "date": "16-20 Nov 2026"
+      "date": "23-27 Nov 2026"
     }
   },
   "livestock": {
