@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "note": "Updated the LGC fallback to Ecovantage's 23-27 Nov close of A$7.30 (up A$0.05; Cal 27 A$7.65, Cal 28 A$7.00), because the live LGC feed failed again on this week's wording. GPU anchors stay: Ornn's H200 settlement rose 19% in a week to US$7.13 (28 Nov), but Vast.ai H200 asks are up only about 7%, which the live index already carries, and Gatewell's 8-GPU board prices were unchanged on 28 Nov.",
+  "updated": "2026-12-04",
+  "note": "1X began the first NEO deliveries to developers and some consumers (RobotToday, 3 Dec), UBTECH unveiled the Walker S3 without a price, and the outlook now mentions China's export licences for legged-robot hardware, software and know-how from 29 Dec. GPU anchors, the humanoid price and readiness curves are unchanged (Ornn's H200 index is down 6% over 30 days), and the LGC fallback stays at the 23-27 Nov close of A$7.30 because the live feed broke when Ecovantage moved its weekly update into a dashboard (A$7.35 spot on 4 Dec).",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -119,7 +119,7 @@
     "leaseUsdPerMonth": 1500,
     "unitreeH2Anchor": 29900,
     "basis": "A full-size Unitree H2 (US$29,900) with two Dex5-S dexterous hands (~US$6,350 each) is the cheapest work-capable configuration on open sale. 1X NEO sells at US$20,000 or US$499/month for homes but is teleoperation-assisted.",
-    "outlook": "Unitree's full-size humanoid price has fallen from about US$90,000 (H1) to US$29,900 (H2) as Chinese makers scaled; dexterous, reliable autonomy for unstructured outdoor work is still the bottleneck. Expect indoor, repetitive tasks (cleaning, harvesting in rows) first and livestock work last.",
+    "outlook": "Unitree's full-size humanoid price has fallen from about US$90,000 (H1) to US$29,900 (H2) as Chinese makers scaled, and 1X began the first home deliveries of NEO in December 2026; dexterous, reliable autonomy for unstructured outdoor work is still the bottleneck. From 29 December 2026 China will require export licences for many four-legged robots and for software and know-how made for any legged robot, which could add paperwork or delays for Chinese humanoids even though two-legged robots themselves are exempt. Expect indoor, repetitive tasks (cleaning, harvesting in rows) first and livestock work last.",
     "models": [
       {
         "name": "Unitree R1",
@@ -143,10 +143,10 @@
         "name": "1X NEO",
         "maker": "1X",
         "priceUsd": 20000,
-        "availability": "US$20,000 or US$499/month; 1X says it will start shipping to developers and some consumers in December 2026",
+        "availability": "US$20,000 or US$499/month; first deliveries to developers and some consumers began in early December 2026 (not yet a full rollout)",
         "class": "Home robot, teleoperation-assisted",
-        "source": "https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich",
-        "date": "2026-11-20"
+        "source": "https://robottoday.com/industry-briefing/1x-technologies-begins-first-neo-home-humanoid-robot-deliveries-with-remote-expert-support/19616",
+        "date": "2026-12-03"
       },
       {
         "name": "Unitree H2",
@@ -246,6 +246,15 @@
         "class": "Full-size service humanoid (76 DoF, 21-DoF tactile hands)",
         "source": "https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0",
         "date": "2026-11-25"
+      },
+      {
+        "name": "UBTECH Walker S3",
+        "maker": "UBTECH",
+        "priceUsd": null,
+        "availability": "Unveiled 29 Nov 2026; price, ship date and customers not announced",
+        "class": "Full-size industrial humanoid (174 cm, 59.3 kg, 2,070 TOPS, 30-second battery swaps)",
+        "source": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid",
+        "date": "2026-12-01"
       }
     ],
     "tasks": {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "note": "Re-verified 26 steps: every grid step against Essential Energy's unchanged HV connection timeline and emergency backstop rule, the A$625 pre-lodgement meeting, the site option (the lot sold in April 2026 and isn't listed), the finance, tender and build steps, and the energy offtake, whose LGC source now points to Ecovantage's 23-27 Nov update. No durations or statuses changed: at today's lead times the investment decision falls on 3 July 2028 and energisation on 17 September 2029, with everything operating by 22 October 2029.",
+  "updated": "2026-12-04",
+  "note": "Re-checked 27 steps against today's sources; only the homestead-lease rent source changed (HtAG Taree vacancy 2.05%, rents up 4.7% a year), and no step changed status or duration. At today's lead times the investment decision is 7 Jul 2028 and energisation 21 Sep 2029, with operations from 26 Oct 2029.",
   "startDate": null,
   "steps": [
     {
@@ -77,7 +77,7 @@
           "date": "19 Oct 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "concept",
@@ -96,7 +96,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "pre-da",
@@ -140,7 +140,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "da-lodge",
@@ -178,7 +178,7 @@
           "date": "1 Mar 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "da-determined",
@@ -203,7 +203,7 @@
           "date": "28 Oct 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "ee-register",
@@ -365,7 +365,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=markets"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "servers-quote",
@@ -393,7 +393,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "gpu-contract",
@@ -595,7 +595,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "battery-order",
@@ -616,7 +616,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "pv-order",
@@ -634,10 +634,10 @@
         {
           "title": "InfoLink: TOPCon module spot prices",
           "url": "https://www.infolink-group.com/spot-price/en/",
-          "date": "Nov 2026"
+          "date": "2 Dec 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "dc-order",
@@ -695,7 +695,7 @@
           "date": "27 Nov 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "detail-design",
@@ -743,7 +743,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "pic",
@@ -766,7 +766,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "bees",
@@ -794,7 +794,7 @@
           "date": "2026-27"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "egg-licence",
@@ -817,7 +817,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "site-works",
@@ -1005,7 +1005,7 @@
           "date": "17 Nov 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "energy-offtake",
@@ -1127,7 +1127,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-29"
+      "checked": "2026-12-04"
     },
     {
       "id": "homestead-lease",
@@ -1145,12 +1145,12 @@
       "status": "todo",
       "sources": [
         {
-          "title": "HtAG Analytics: Taree 2430 rents and vacancy (vacancy 1.81%, rents up 4.9% a year)",
+          "title": "HtAG Analytics: Taree 2430 rents and vacancy (vacancy 2.05%, rents up 4.7% a year)",
           "url": "https://www.htag.com.au/nsw/nsw328-mid-coast-council/taree-nsw-2430/",
-          "date": "Nov 2026"
+          "date": "Dec 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "cabins-build",
@@ -1184,7 +1184,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "cabin-bookings",
@@ -1210,7 +1210,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "cabins-open",
@@ -1234,7 +1234,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "greenhouse-build",
@@ -1268,7 +1268,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "produce-buyers",
@@ -1301,7 +1301,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "restock",
@@ -1328,7 +1328,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "egg-buyers",
@@ -1351,7 +1351,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "robot-lease",
@@ -1391,7 +1391,7 @@
           "date": "11 Sep 2026"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     },
     {
       "id": "operating",
@@ -1423,7 +1423,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=overview"
         }
       ],
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     }
   ],
   "signups": [
