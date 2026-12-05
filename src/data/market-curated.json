@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "note": "1X began the first NEO deliveries to developers and some consumers (RobotToday, 3 Dec), UBTECH unveiled the Walker S3 without a price, and the outlook now mentions China's export licences for legged-robot hardware, software and know-how from 29 Dec. GPU anchors, the humanoid price and readiness curves are unchanged (Ornn's H200 index is down 6% over 30 days), and the LGC fallback stays at the 23-27 Nov close of A$7.30 because the live feed broke when Ecovantage moved its weekly update into a dashboard (A$7.35 spot on 4 Dec).",
+  "updated": "2026-12-05",
+  "note": "The LGC fallback moves to Ecovantage's 4 Dec weekly close of A$7.25 (down A$0.05; Cal 27 A$7.75, Cal 28 A$6.75), and the robot list adds Faraday Future's US$89,900 Futurist reception humanoid, XPENG's guidance that IRON will cost above CN¥300,000 (about US$44,700) and Musk's Q4 2027 target for Optimus. GPU anchors, server prices, the humanoid price and readiness curves are unchanged: Ornn's 3 Dec index is down 12-14% over 30 days for H200 and B300, but Vast.ai asks are flat to higher and Gatewell's 3 Dec board prices haven't moved.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -81,12 +81,12 @@
     }
   },
   "lgc": {
-    "price": 7.3,
-    "date": "2026-11-25",
+    "price": 7.25,
+    "date": "2026-12-04",
     "source": {
       "title": "Ecovantage weekly market update",
       "url": "https://www.ecovantage.com.au/energy-certificate-market-update/",
-      "date": "23-27 Nov 2026"
+      "date": "30 Nov-4 Dec 2026"
     }
   },
   "livestock": {
@@ -179,10 +179,10 @@
         "name": "Tesla Optimus V3",
         "maker": "Tesla",
         "priceUsd": null,
-        "availability": "Not for sale; early production at Fremont, outside deliveries targeted for late 2027",
+        "availability": "Not for sale; the Fremont line is ramping and on 3 Dec 2026 Musk said a useful robot made at scale should come in roughly Q4 2027 (no price or orders yet)",
         "class": "Full-size general purpose",
-        "source": "https://www.humanoidsdaily.com/news/tesla-q3-2026-optimus-production-fremont-2027-deliveries",
-        "date": "2026-10-22"
+        "source": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+        "date": "2026-12-03"
       },
       {
         "name": "Figure 03",
@@ -242,10 +242,10 @@
         "name": "XPENG IRON",
         "maker": "XPENG",
         "priceUsd": null,
-        "availability": "Not yet for sale: mass production starts January 2027 and enterprise deliveries for retail, hospitality and reception from Q2 2027; price not announced",
+        "availability": "Not yet for sale: mass production from January 2027, launch in Q2 2027 and global deliveries from the second half of 2027; CEO He Xiaopeng says it will cost above CN¥300,000 (about US$44,700) in China, starting with store-guide and reception work",
         "class": "Full-size service humanoid (76 DoF, 21-DoF tactile hands)",
-        "source": "https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0",
-        "date": "2026-11-25"
+        "source": "https://www.automotiveworld.com/news/xpeng-sees-robot-profits-overtaking-cars-within-five-years/",
+        "date": "2026-12-03"
       },
       {
         "name": "UBTECH Walker S3",
@@ -255,6 +255,15 @@
         "class": "Full-size industrial humanoid (174 cm, 59.3 kg, 2,070 TOPS, 30-second battery swaps)",
         "source": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid",
         "date": "2026-12-01"
+      },
+      {
+        "name": "FF All-New Futurist",
+        "maker": "Faraday Future (FF EAI-Robotics)",
+        "priceUsd": 89900,
+        "availability": "On sale in the US at an MSRP of US$89,900",
+        "class": "Full-size reception and events humanoid (173 cm, 31 DoF, 1 kg payload per arm)",
+        "source": "https://shop.ff.com/products/ff-all-new-futurist",
+        "date": "2026-12-05"
       }
     ],
     "tasks": {
