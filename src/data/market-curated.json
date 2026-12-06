@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "note": "The LGC fallback moves to Ecovantage's 4 Dec weekly close of A$7.25 (down A$0.05; Cal 27 A$7.75, Cal 28 A$6.75), and the robot list adds Faraday Future's US$89,900 Futurist reception humanoid, XPENG's guidance that IRON will cost above CN¥300,000 (about US$44,700) and Musk's Q4 2027 target for Optimus. GPU anchors, server prices, the humanoid price and readiness curves are unchanged: Ornn's 3 Dec index is down 12-14% over 30 days for H200 and B300, but Vast.ai asks are flat to higher and Gatewell's 3 Dec board prices haven't moved.",
+  "updated": "2026-12-06",
+  "note": "No price inputs changed today: Ornn's 4 Dec settlements eased again (H200 US$6.07, down 10.5% in a week) while Vast.ai's smoothed asks held, and Ecovantage's LGC spot stayed at A$7.25 through 6 Dec. The robot list adds Unitree's H2-X at US$25,400, but that standard version has no hands or developer access (the EDU version is on quote), so the work-capable price stays at US$42,000.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -156,6 +156,15 @@
         "class": "Full-size humanoid (1.8 m)",
         "source": "https://shop.unitree.com/collections/humanoid-robot",
         "date": "2026-10-26"
+      },
+      {
+        "name": "Unitree H2-X",
+        "maker": "Unitree",
+        "priceUsd": 25400,
+        "availability": "Listed at US$25,400 for the standard version, which has no dexterous hands or developer access; the EDU version with hands and a development computer is on quote",
+        "class": "Full-size humanoid (1.725 m, 31 DoF, hot-swap batteries; security and service)",
+        "source": "https://www.unitree.com/H2-X/",
+        "date": "2026-12-06"
       },
       {
         "name": "Unitree H1",
