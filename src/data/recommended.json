@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T22:41:33.269Z",
+  "generatedAt": "2026-12-07T00:12:32.227Z",
   "evaluations": 619,
-  "ms": 880,
+  "ms": 1389,
   "options": {
     "objective": "npv",
     "capexBudget": 25000000,

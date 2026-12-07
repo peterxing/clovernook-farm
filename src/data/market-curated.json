@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "note": "No price inputs changed today: Ornn's 4 Dec settlements eased again (H200 US$6.07, down 10.5% in a week) while Vast.ai's smoothed asks held, and Ecovantage's LGC spot stayed at A$7.25 through 6 Dec. The robot list adds Unitree's H2-X at US$25,400, but that standard version has no hands or developer access (the EDU version is on quote), so the work-capable price stays at US$42,000.",
+  "updated": "2026-12-07",
+  "note": "No material changes today: Ornn's 5 Dec settlements eased again (H200 US$5.97, down 16% in a week) while Vast.ai asks held, and Ecovantage's 30 Nov-4 Dec update confirms the A$7.25 LGC close. The week's robot news, including a laundry pilot at a Hangzhou hotel and Proception's US$65,000 two-armed research robot, doesn't change the humanoid price or readiness curves.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,

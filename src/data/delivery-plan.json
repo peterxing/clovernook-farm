@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "note": "Re-checked 15 steps, including the site (still not listed), the RFS bush fire rules, the planning panel pathway, the CER accreditation and mid-scale solar rules, equipment lead times, Vast.ai's data-centre requirements and the egg, PIC and beekeeper rules; nothing changed. At today's lead times the investment decision is 9 Jul 2028 and energisation 23 Sep 2029, with operations from 28 Oct 2029.",
+  "updated": "2026-12-07",
+  "note": "No material changes today: re-checked 11 steps, including the homestead rent source (HtAG Taree vacancy 2.05%, rents up 4.7%), the NSW Planning Portal, Airbnb and the robot-lease prices (1X NEO US$499 a month, Agility Digit 5 about US$8,500 a month). At today's lead times the investment decision is 10 Jul 2028 and energisation 24 Sep 2029, with operations from 29 Oct 2029.",
   "startDate": null,
   "steps": [
     {
@@ -96,7 +96,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "pre-da",
@@ -740,10 +740,10 @@
         {
           "title": "NSW Planning Portal",
           "url": "https://www.planningportal.nsw.gov.au/",
-          "date": "Nov 2026"
+          "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "pic",
@@ -1150,7 +1150,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "cabins-build",
@@ -1184,7 +1184,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "cabin-bookings",
@@ -1210,7 +1210,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "cabins-open",
@@ -1234,7 +1234,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "greenhouse-build",
@@ -1268,7 +1268,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "produce-buyers",
@@ -1301,7 +1301,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "restock",
@@ -1328,7 +1328,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "egg-buyers",
@@ -1378,7 +1378,7 @@
         {
           "title": "1X: NEO order page (US$20,000 or US$499 a month)",
           "url": "https://www.1x.tech/order",
-          "date": "Nov 2026"
+          "date": "Dec 2026"
         },
         {
           "title": "Churchill Capital Corp XI (Agility Robotics merger), SEC Form 425: Digit 5 orders modelled at about US$8,500 per robot a month under robots-as-a-service",
@@ -1391,7 +1391,7 @@
           "date": "11 Sep 2026"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "id": "operating",
@@ -1423,7 +1423,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=overview"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     }
   ],
   "signups": [
