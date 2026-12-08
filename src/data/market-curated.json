@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "note": "No material changes today: Ornn's 5 Dec settlements eased again (H200 US$5.97, down 16% in a week) while Vast.ai asks held, and Ecovantage's 30 Nov-4 Dec update confirms the A$7.25 LGC close. The week's robot news, including a laundry pilot at a Hangzhou hotel and Proception's US$65,000 two-armed research robot, doesn't change the humanoid price or readiness curves.",
+  "updated": "2026-12-08",
+  "note": "No material changes today: Ornn's 6 Dec settlements (B300 US$10.45, H200 US$5.92) and GPU.ai's 8 Dec floors keep easing from November's highs while Vast.ai asks held, and Ecovantage's LGC spot stayed at A$7.25 through 8 Dec. Robot news, including Counterpoint's count of more than 16,000 humanoids shipped in Q3 and Proception's aim to cut its US$65,000 research robot below US$20,000, doesn't change prices or readiness.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,

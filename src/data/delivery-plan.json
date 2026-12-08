@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "note": "No material changes today: re-checked 11 steps, including the homestead rent source (HtAG Taree vacancy 2.05%, rents up 4.7%), the NSW Planning Portal, Airbnb and the robot-lease prices (1X NEO US$499 a month, Agility Digit 5 about US$8,500 a month). At today's lead times the investment decision is 10 Jul 2028 and energisation 24 Sep 2029, with operations from 29 Oct 2029.",
+  "updated": "2026-12-08",
+  "note": "Re-checked 25 steps, including every grid step against Essential Energy's unchanged HV timeline and backstop rule, the A$625 pre-lodgement meeting and the build-cost sources; Gatewell's page again shows its 27 Nov board prices (unchanged), so those source dates are corrected. At today's lead times the investment decision is 11 Jul 2028 and energisation 25 Sep 2029, with operations from 30 Oct 2029.",
   "startDate": null,
   "steps": [
     {
@@ -52,7 +52,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "survey",
@@ -116,7 +116,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "studies",
@@ -221,7 +221,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "ee-prelim",
@@ -249,7 +249,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "ee-investigation",
@@ -269,7 +269,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "ee-studies",
@@ -304,7 +304,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "connection-offer",
@@ -333,7 +333,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "gpu-loi",
@@ -385,7 +385,7 @@
         {
           "title": "Gatewell: HGX B300, B200 and H200 board prices and shipping times",
           "url": "https://gatewellusa.com/ai-compute/datacenter-gpu-prices",
-          "date": "3 Dec 2026"
+          "date": "27 Nov 2026"
         },
         {
           "title": "Mercatus: 8-GPU server prices and allocation",
@@ -393,7 +393,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "gpu-contract",
@@ -416,7 +416,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "finance",
@@ -476,7 +476,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "fid",
@@ -525,7 +525,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=finance"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "connection-accept",
@@ -548,7 +548,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "epc-contract",
@@ -574,7 +574,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=finance"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "long-lead",
@@ -664,7 +664,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "servers-order",
@@ -692,10 +692,10 @@
         {
           "title": "Gatewell: HGX board prices and shipping times",
           "url": "https://gatewellusa.com/ai-compute/datacenter-gpu-prices",
-          "date": "3 Dec 2026"
+          "date": "27 Nov 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "detail-design",
@@ -714,7 +714,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=risk"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "cc",
@@ -836,7 +836,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=approvals"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "pv-install",
@@ -856,7 +856,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "bess-install",
@@ -876,7 +876,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=energy"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "install-electrical",
@@ -902,7 +902,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "connection-works",
@@ -931,7 +931,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "energise",
@@ -963,7 +963,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "lgc-accreditation",
@@ -1056,7 +1056,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "servers-install",
@@ -1080,7 +1080,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "gpus-live",
@@ -1104,7 +1104,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "gpu-marketplace",
