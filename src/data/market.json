@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T01:43:05.237Z",
+  "updated": "2026-12-10T00:27:06.243Z",
   "fx": {
     "ok": true,
-    "usdAud": 1.5242,
-    "audUsd": 0.6561,
-    "date": "2026-12-08",
+    "usdAud": 1.5168,
+    "audUsd": 0.6593,
+    "date": "2026-12-09",
     "source": "RBA F11.1 (A$1 = US$)",
     "url": "https://www.rba.gov.au/statistics/tables/#exchange-rates"
   },
@@ -13,13 +13,9 @@
     "models": {
       "B300": {
         "p25": 10.615,
-        "median": 11.251,
-        "n": 17,
+        "median": 10.739,
+        "n": 16,
         "hist": [
-          {
-            "date": "2026-11-24",
-            "p25": 9.651
-          },
           {
             "date": "2026-11-25",
             "p25": 7.501
@@ -71,21 +67,21 @@
           {
             "date": "2026-12-09",
             "p25": 10.615
+          },
+          {
+            "date": "2026-12-10",
+            "p25": 10.615
           }
         ],
-        "p25s": 10.001,
-        "ratio": 1.0062,
+        "p25s": 10.002,
+        "ratio": 1.0063,
         "anchorKey": "6.5|9.939"
       },
       "B200": {
-        "p25": 8.74,
-        "median": 9.376,
-        "n": 11,
+        "p25": 8.13,
+        "median": 8.751,
+        "n": 21,
         "hist": [
-          {
-            "date": "2026-11-24",
-            "p25": 7.501
-          },
           {
             "date": "2026-11-25",
             "p25": 7.502
@@ -137,6 +133,10 @@
           {
             "date": "2026-12-09",
             "p25": 8.74
+          },
+          {
+            "date": "2026-12-10",
+            "p25": 8.13
           }
         ],
         "p25s": 8.277,
@@ -144,14 +144,10 @@
         "anchorKey": "5|8.75"
       },
       "H200": {
-        "p25": 3.894,
+        "p25": 3.802,
         "median": 4.002,
-        "n": 45,
+        "n": 41,
         "hist": [
-          {
-            "date": "2026-11-25",
-            "p25": 4.006
-          },
           {
             "date": "2026-11-26",
             "p25": 4.002
@@ -203,21 +199,21 @@
           {
             "date": "2026-12-09",
             "p25": 3.894
+          },
+          {
+            "date": "2026-12-10",
+            "p25": 3.802
           }
         ],
-        "p25s": 3.785,
-        "ratio": 1.0131,
+        "p25s": 3.802,
+        "ratio": 1.0177,
         "anchorKey": "3.8|3.736"
       },
       "RTXPRO6000": {
-        "p25": 1.422,
-        "median": 1.547,
+        "p25": 1.401,
+        "median": 1.536,
         "n": 128,
         "hist": [
-          {
-            "date": "2026-11-25",
-            "p25": 1.467
-          },
           {
             "date": "2026-11-26",
             "p25": 1.485
@@ -269,6 +265,10 @@
           {
             "date": "2026-12-09",
             "p25": 1.422
+          },
+          {
+            "date": "2026-12-10",
+            "p25": 1.401
           }
         ],
         "p25s": 1.468,
@@ -278,12 +278,8 @@
       "L40S": {
         "p25": 0.467,
         "median": 0.734,
-        "n": 27,
+        "n": 23,
         "hist": [
-          {
-            "date": "2026-11-25",
-            "p25": 0.535
-          },
           {
             "date": "2026-11-26",
             "p25": 0.467
@@ -335,6 +331,10 @@
           {
             "date": "2026-12-09",
             "p25": 0.467
+          },
+          {
+            "date": "2026-12-10",
+            "p25": 0.467
           }
         ],
         "p25s": 0.575,
@@ -342,14 +342,14 @@
         "anchorKey": "0.75|0.467"
       }
     },
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "Vast.ai marketplace, rentable on-demand offers (US$/GPU-hr; 7-day median of the lower quartile, ≥8 offers)",
     "url": "https://vast.ai/pricing"
   },
   "solarModule": {
     "ok": true,
-    "usdPerW": 0.114,
-    "date": "2026-12-09",
+    "usdPerW": 0.112,
+    "date": "2026-12-10",
     "source": "InfoLink spot price, TOPCon module (USD/W, average)",
     "url": "https://www.infolink-group.com/spot-price/en/"
   },
@@ -426,7 +426,7 @@
       "priceUsd": 20000,
       "monthlyUsd": 499
     },
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "Unitree store and 1X order page (list prices, US$)",
     "url": "https://shop.unitree.com/collections/humanoid-robot"
   },
@@ -442,11 +442,11 @@
   },
   "nem": {
     "ok": true,
-    "mean30": 103.35,
-    "mean365": 81.65,
+    "mean30": 103.21,
+    "mean365": 81.61,
     "negShare365": 0.0466,
-    "through": "2026-12-08",
-    "date": "2026-12-08",
+    "through": "2026-12-09",
+    "date": "2026-12-09",
     "source": "AEMO NSW1 5-minute prices",
     "url": "https://aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem/aggregated-data"
   }
