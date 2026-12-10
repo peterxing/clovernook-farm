@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "note": "Re-checked 25 steps, including every grid step against Essential Energy's unchanged HV timeline and backstop rule, the A$625 pre-lodgement meeting and the build-cost sources; Gatewell's page again shows its 27 Nov board prices (unchanged), so those source dates are corrected. At today's lead times the investment decision is 11 Jul 2028 and energisation 25 Sep 2029, with operations from 30 Oct 2029.",
+  "updated": "2026-12-10",
+  "note": "Re-checked 17 steps, including the site (sold in April 2026 and still not listed), the RFS bush fire rules, the planning panel pathway, CER accreditation and mid-scale solar rules, equipment lead times, Vast.ai's data-centre rules, the egg, PIC and beekeeper rules, and the GPU rent and loan sources; nothing changed apart from InfoLink's 9 Dec module price date. At today's lead times the investment decision is 13 Jul 2028 and energisation 27 Sep 2029, with operations from 1 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -27,7 +27,7 @@
           "date": "2025"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "dev-budget",
@@ -77,7 +77,7 @@
           "date": "19 Oct 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "concept",
@@ -140,7 +140,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "da-lodge",
@@ -178,7 +178,7 @@
           "date": "1 Mar 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "da-determined",
@@ -203,7 +203,7 @@
           "date": "28 Oct 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "ee-register",
@@ -365,7 +365,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=markets"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-10"
     },
     {
       "id": "servers-quote",
@@ -451,7 +451,7 @@
           "date": "19 Oct 2026"
         }
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-10"
     },
     {
       "id": "epc-tender",
@@ -595,7 +595,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "battery-order",
@@ -616,7 +616,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "pv-order",
@@ -634,10 +634,10 @@
         {
           "title": "InfoLink: TOPCon module spot prices",
           "url": "https://www.infolink-group.com/spot-price/en/",
-          "date": "2 Dec 2026"
+          "date": "9 Dec 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "dc-order",
@@ -766,7 +766,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "bees",
@@ -794,7 +794,7 @@
           "date": "2026-27"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "egg-licence",
@@ -817,7 +817,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "site-works",
@@ -1005,7 +1005,7 @@
           "date": "17 Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "energy-offtake",
@@ -1033,7 +1033,7 @@
           "date": "30 Nov-4 Dec 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "dc-build",
@@ -1127,7 +1127,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "homestead-lease",
@@ -1351,7 +1351,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-06"
+      "checked": "2026-12-10"
     },
     {
       "id": "robot-lease",

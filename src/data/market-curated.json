@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "note": "No material changes today: Ornn's 6 Dec settlements (B300 US$10.45, H200 US$5.92) and GPU.ai's 8 Dec floors keep easing from November's highs while Vast.ai asks held, and Ecovantage's LGC spot stayed at A$7.25 through 8 Dec. Robot news, including Counterpoint's count of more than 16,000 humanoids shipped in Q3 and Proception's aim to cut its US$65,000 research robot below US$20,000, doesn't change prices or readiness.",
+  "updated": "2026-12-10",
+  "note": "Added EngineAI's T800, which sells from about US$25,000 (RMB 180,000) without dexterous hands (Humanoids Daily, 8 Dec), so the US$42,000 work-capable price, which assumes hands, stays. GPU anchors, the A$7.25 LGC fallback (the 4 Dec weekly close; spot was A$7.40 on 9-10 Dec) and readiness curves are unchanged, as Ornn's 8 Dec rents were flat to firmer and Gatewell's 27 Nov board prices still stand.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -165,6 +165,15 @@
         "class": "Full-size humanoid (1.725 m, 31 DoF, hot-swap batteries; security and service)",
         "source": "https://www.unitree.com/H2-X/",
         "date": "2026-12-06"
+      },
+      {
+        "name": "EngineAI T800",
+        "maker": "EngineAI",
+        "priceUsd": 25000,
+        "availability": "Sold from RMB 180,000 (about US$25,000) for the basic version, which has no dexterous hands; the smart version adds an NVIDIA Orin computer and optional three-finger hands at an unlisted price, and US fight league REK has run T800s since September 2026",
+        "class": "Full-size humanoid (1.73 m, 29 DoF without hands)",
+        "source": "https://www.humanoidsdaily.com/news/rek-starbase-spacex-holiday-party-chinese-humanoids-optimus",
+        "date": "2026-12-08"
       },
       {
         "name": "Unitree H1",
