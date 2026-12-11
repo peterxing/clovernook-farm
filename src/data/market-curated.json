@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "note": "Added EngineAI's T800, which sells from about US$25,000 (RMB 180,000) without dexterous hands (Humanoids Daily, 8 Dec), so the US$42,000 work-capable price, which assumes hands, stays. GPU anchors, the A$7.25 LGC fallback (the 4 Dec weekly close; spot was A$7.40 on 9-10 Dec) and readiness curves are unchanged, as Ornn's 8 Dec rents were flat to firmer and Gatewell's 27 Nov board prices still stand.",
+  "updated": "2026-12-11",
+  "note": "No material changes today: CSIRO's GenCost 2026-27 draft (8 Dec) says battery costs fell 5% and large-scale solar 3% over the past year, but the battery and solar inputs stay until the draft's figures for one- and two-hour batteries can be checked, and the live module index already carries the solar module price fall. GPU anchors, the A$7.25 LGC fallback (Ecovantage spot A$7.30 on 10-11 Dec) and readiness curves are unchanged, as Ornn's 9 Dec rents held (B300 US$10.72, H200 US$6.54).",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
