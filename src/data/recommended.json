@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T03:52:54.180Z",
-  "evaluations": 619,
-  "ms": 3677,
+  "generatedAt": "2026-12-11T07:58:36.918Z",
+  "evaluations": 618,
+  "ms": 1535,
   "options": {
     "objective": "npv",
     "capexBudget": 25000000,
@@ -38,7 +38,7 @@
     "pv.dcAcRatio": 1.1,
     "pv.clearanceM": 3.7,
     "grid.importLimitKw": 750,
-    "grid.exportLimitKw": 2000,
+    "grid.exportLimitKw": 1000,
     "bess.powerKw": 1000,
     "bess.hours": 2,
     "compute.model": "B300",
@@ -55,10 +55,10 @@
     "robots.acquisition": "lease"
   },
   "metrics": {
-    "npv": 3029989,
-    "irr": 0.0971,
-    "capex": 24832827,
-    "ebitda1": 7094597,
+    "npv": 3100459,
+    "irr": 0.0976,
+    "capex": 24877062,
+    "ebitda1": 7179314,
     "kwdc": 1538,
     "bessKwh": 2000,
     "gpus": 128,
