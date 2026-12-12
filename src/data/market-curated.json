@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "note": "No material changes today: CSIRO's GenCost 2026-27 draft (8 Dec) says battery costs fell 5% and large-scale solar 3% over the past year, but the battery and solar inputs stay until the draft's figures for one- and two-hour batteries can be checked, and the live module index already carries the solar module price fall. GPU anchors, the A$7.25 LGC fallback (Ecovantage spot A$7.30 on 10-11 Dec) and readiness curves are unchanged, as Ornn's 9 Dec rents held (B300 US$10.72, H200 US$6.54).",
+  "updated": "2026-12-12",
+  "note": "The LGC fallback moves to Ecovantage's 11 Dec close of A$7.50 (up A$0.25 on the week; Cal 27 A$7.55, Cal 28 A$7.30), as the live LGC feed is still stuck at A$7.25. GPU anchors, the humanoid price and readiness curves are unchanged (Ornn's 10 Dec rents held, B300 US$10.98), and livestock margins stay because the ABARES feed is stale, though the young cattle indicator has risen to 1,069c (9 Dec) from the 939c the model still uses.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -81,12 +81,12 @@
     }
   },
   "lgc": {
-    "price": 7.25,
-    "date": "2026-12-04",
+    "price": 7.5,
+    "date": "2026-12-11",
     "source": {
       "title": "Ecovantage weekly market update",
       "url": "https://www.ecovantage.com.au/energy-certificate-market-update/",
-      "date": "30 Nov-4 Dec 2026"
+      "date": "7-11 Dec 2026"
     }
   },
   "livestock": {
