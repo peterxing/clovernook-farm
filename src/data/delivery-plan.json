@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "note": "Re-checked 25 steps, including every grid step against Essential Energy's unchanged HV timeline and backstop rule, the A$625 pre-lodgement meeting, Gatewell's unchanged 27 Nov board prices and Ecovantage's 11 Dec LGC close; no step changed status or duration. At today's lead times the investment decision is 15 Jul 2028 and energisation 29 Sep 2029, with operations from 3 Nov 2029.",
+  "updated": "2026-12-13",
+  "note": "Re-checked the 16 steps last checked on 10 Dec, including the Clean Energy Regulator's accreditation and mid-scale solar rules, the RFS bush fire guidance (PBP 2019 still in force), Vast.ai's certified data centre requirements, transformer and battery lead times, and the egg, PIC and beekeeper rules; no step changed status or duration. At today's lead times the investment decision is 16 Jul 2028 and energisation 30 Sep 2029, with operations from 4 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -27,7 +27,7 @@
           "date": "2025"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "dev-budget",
@@ -77,7 +77,7 @@
           "date": "19 Oct 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "concept",
@@ -140,7 +140,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "da-lodge",
@@ -178,7 +178,7 @@
           "date": "1 Mar 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "da-determined",
@@ -203,7 +203,7 @@
           "date": "28 Oct 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "ee-register",
@@ -365,7 +365,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=markets"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "servers-quote",
@@ -451,7 +451,7 @@
           "date": "19 Oct 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "epc-tender",
@@ -600,7 +600,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "battery-order",
@@ -621,7 +621,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "pv-order",
@@ -642,7 +642,7 @@
           "date": "9 Dec 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "dc-order",
@@ -771,7 +771,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "bees",
@@ -799,7 +799,7 @@
           "date": "2026-27"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "egg-licence",
@@ -822,7 +822,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "site-works",
@@ -1010,7 +1010,7 @@
           "date": "17 Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "energy-offtake",
@@ -1132,7 +1132,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "homestead-lease",
@@ -1356,7 +1356,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-10"
+      "checked": "2026-12-13"
     },
     {
       "id": "robot-lease",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "note": "The LGC fallback moves to Ecovantage's 11 Dec close of A$7.50 (up A$0.25 on the week; Cal 27 A$7.55, Cal 28 A$7.30), as the live LGC feed is still stuck at A$7.25. GPU anchors, the humanoid price and readiness curves are unchanged (Ornn's 10 Dec rents held, B300 US$10.98), and livestock margins stay because the ABARES feed is stale, though the young cattle indicator has risen to 1,069c (9 Dec) from the 939c the model still uses.",
+  "updated": "2026-12-13",
+  "note": "No material changes today: GPU anchors, the A$7.50 LGC fallback (Ecovantage's spot is unchanged since 11 Dec), the humanoid price and readiness curves stay as they were. Ornn's 11 Dec rents barely moved for the B300 (US$10.93), the H200's dip to US$5.97 is within its range for the past month, and no humanoid maker changed a list price or reported a milestone for farm tasks.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
