@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "note": "Re-checked the 16 steps last checked on 10 Dec, including the Clean Energy Regulator's accreditation and mid-scale solar rules, the RFS bush fire guidance (PBP 2019 still in force), Vast.ai's certified data centre requirements, transformer and battery lead times, and the egg, PIC and beekeeper rules; no step changed status or duration. At today's lead times the investment decision is 16 Jul 2028 and energisation 30 Sep 2029, with operations from 4 Nov 2029.",
+  "updated": "2026-12-14",
+  "note": "Re-checked the 12 steps last checked on 11 Dec, including the robot-lease prices (1X NEO US$20,000 or US$499 a month; Agility Digit about US$8,500 a month), the homestead rent source (HtAG Taree vacancy 2.05%, rents up 4.7%), the solar and battery build-cost sources and the NSW Planning Portal; no step changed status or duration. At today's lead times the investment decision is 17 Jul 2028 and energisation 1 Oct 2029, with operations from 5 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -96,7 +96,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "pre-da",
@@ -481,7 +481,7 @@
           "date": "8 Dec 2026"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "fid",
@@ -748,7 +748,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "pic",
@@ -1155,7 +1155,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "cabins-build",
@@ -1189,7 +1189,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "cabin-bookings",
@@ -1215,7 +1215,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "cabins-open",
@@ -1239,7 +1239,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "greenhouse-build",
@@ -1273,7 +1273,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "produce-buyers",
@@ -1306,7 +1306,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "restock",
@@ -1333,7 +1333,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "egg-buyers",
@@ -1396,7 +1396,7 @@
           "date": "11 Sep 2026"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     },
     {
       "id": "operating",
@@ -1428,7 +1428,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=overview"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-14"
     }
   ],
   "signups": [
