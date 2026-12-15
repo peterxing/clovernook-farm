@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "note": "No material changes today: Ecovantage's weekly update confirms the A$7.50 LGC close for 7-11 Dec that the fallback already uses, and GPU anchors, the humanoid price and readiness curves are unchanged. Ornn's 12 Dec rents moved little for the B300 (US$10.76) and B200 (US$8.57), and the H200's slide to US$5.61 at neoclouds isn't matched by marketplace asks, which rose.",
+  "updated": "2026-12-15",
+  "note": "No material changes today: GPU anchors, the A$7.50 LGC fallback (the last weekly close, on 11 Dec), the humanoid price and readiness curves are unchanged. Ornn's 13 Dec rents held (B300 US$10.71, B200 US$8.53, H200 US$5.73), Gatewell reposted unchanged 8-GPU board prices on 13 Dec, and LGC spot edged up to A$7.60 on 14 Dec.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
