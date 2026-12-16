@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "note": "No material changes today: GPU anchors, the A$7.50 LGC fallback (the last weekly close, on 11 Dec), the humanoid price and readiness curves are unchanged. Ornn's 13 Dec rents held (B300 US$10.71, B200 US$8.53, H200 US$5.73), Gatewell reposted unchanged 8-GPU board prices on 13 Dec, and LGC spot edged up to A$7.60 on 14 Dec.",
+  "updated": "2026-12-16",
+  "note": "The Agility Digit 5 entry now says it is still a prototype, with early access in the first half of 2027 and general availability by the end of 2027 (Agility, 15 Dec), and keeps its US$200,000 cost-model price. GPU anchors, the A$7.50 LGC fallback (the 11 Dec weekly close; spot slipped to A$7.30 on 15 Dec), the humanoid price and readiness curves are unchanged, as Ornn's 14 Dec rents held (B300 US$10.59, H200 US$5.65) and no maker changed a list price.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -215,10 +215,10 @@
         "name": "Agility Digit 5",
         "maker": "Agility Robotics",
         "priceUsd": 200000,
-        "availability": "Sold to industrial customers: about US$200,000 to buy plus about US$36,000 a year for software and maintenance, or about US$8,500 a month as a service (Agility S-4 cost model)",
+        "availability": "Still a prototype: early access in the first half of 2027 and general availability by the end of 2027, with more than US$300 million of multiyear orders tied to contract milestones; Agility's S-4 cost model puts it at about US$200,000 to buy plus about US$36,000 a year for software and maintenance, or about US$8,500 a month as a service",
         "class": "Full-size logistics humanoid (totes and bins)",
-        "source": "https://robomorrow.com/en/agility-robotics-digit-economics-s4-revenue-loss-2026/",
-        "date": "2026-09-11"
+        "source": "https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
+        "date": "2026-12-15"
       },
       {
         "name": "Apptronik Apollo",
