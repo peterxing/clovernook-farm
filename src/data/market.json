@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:29:49.776Z",
+  "updated": "2026-12-16T01:56:14.553Z",
   "fx": {
     "ok": true,
     "usdAud": 1.5516,
@@ -12,14 +12,10 @@
     "ok": true,
     "models": {
       "B300": {
-        "p25": 9.378,
-        "median": 9.5,
-        "n": 17,
+        "p25": 9.377,
+        "median": 9.38,
+        "n": 16,
         "hist": [
-          {
-            "date": "2026-11-30",
-            "p25": 9.376
-          },
           {
             "date": "2026-12-01",
             "p25": 9.689
@@ -71,6 +67,10 @@
           {
             "date": "2026-12-15",
             "p25": 9.378
+          },
+          {
+            "date": "2026-12-16",
+            "p25": 9.377
           }
         ],
         "p25s": 10.001,
@@ -78,14 +78,10 @@
         "anchorKey": "6.5|9.939"
       },
       "B200": {
-        "p25": 7.548,
-        "median": 8.128,
-        "n": 15,
+        "p25": 7.5,
+        "median": 8.023,
+        "n": 24,
         "hist": [
-          {
-            "date": "2026-12-01",
-            "p25": 8.128
-          },
           {
             "date": "2026-12-03",
             "p25": 8.128
@@ -137,21 +133,21 @@
           {
             "date": "2026-12-15",
             "p25": 7.548
+          },
+          {
+            "date": "2026-12-16",
+            "p25": 7.5
           }
         ],
-        "p25s": 7.548,
-        "ratio": 0.8626,
+        "p25s": 7.501,
+        "ratio": 0.8573,
         "anchorKey": "5|8.75"
       },
       "H200": {
-        "p25": 4.001,
+        "p25": 3.804,
         "median": 4.254,
-        "n": 69,
+        "n": 70,
         "hist": [
-          {
-            "date": "2026-12-01",
-            "p25": 3.638
-          },
           {
             "date": "2026-12-03",
             "p25": 3.734
@@ -203,6 +199,10 @@
           {
             "date": "2026-12-15",
             "p25": 4.001
+          },
+          {
+            "date": "2026-12-16",
+            "p25": 3.804
           }
         ],
         "p25s": 3.895,
@@ -210,14 +210,10 @@
         "anchorKey": "3.8|3.736"
       },
       "RTXPRO6000": {
-        "p25": 1.419,
-        "median": 1.562,
-        "n": 87,
+        "p25": 1.414,
+        "median": 1.521,
+        "n": 121,
         "hist": [
-          {
-            "date": "2026-12-01",
-            "p25": 1.468
-          },
           {
             "date": "2026-12-03",
             "p25": 1.467
@@ -269,6 +265,10 @@
           {
             "date": "2026-12-15",
             "p25": 1.419
+          },
+          {
+            "date": "2026-12-16",
+            "p25": 1.414
           }
         ],
         "p25s": 1.402,
@@ -280,10 +280,6 @@
         "median": 0.668,
         "n": 19,
         "hist": [
-          {
-            "date": "2026-12-01",
-            "p25": 0.601
-          },
           {
             "date": "2026-12-03",
             "p25": 0.601
@@ -335,21 +331,25 @@
           {
             "date": "2026-12-15",
             "p25": 0.467
+          },
+          {
+            "date": "2026-12-16",
+            "p25": 0.467
           }
         ],
         "p25s": 0.467,
-        "ratio": 1.2226,
+        "ratio": 1.1615,
         "anchorKey": "0.75|0.467"
       }
     },
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "Vast.ai marketplace, rentable on-demand offers (US$/GPU-hr; 7-day median of the lower quartile, ≥8 offers)",
     "url": "https://vast.ai/pricing"
   },
   "solarModule": {
     "ok": true,
     "usdPerW": 0.112,
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "InfoLink spot price, TOPCon module (USD/W, average)",
     "url": "https://www.infolink-group.com/spot-price/en/"
   },
@@ -426,7 +426,7 @@
       "priceUsd": 20000,
       "monthlyUsd": 499
     },
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "Unitree store and 1X order page (list prices, US$)",
     "url": "https://shop.unitree.com/collections/humanoid-robot"
   },
@@ -442,11 +442,11 @@
   },
   "nem": {
     "ok": true,
-    "mean30": 104.89,
-    "mean365": 82.54,
-    "negShare365": 0.0452,
-    "through": "2026-12-14",
-    "date": "2026-12-14",
+    "mean30": 104.31,
+    "mean365": 82.7,
+    "negShare365": 0.0451,
+    "through": "2026-12-15",
+    "date": "2026-12-15",
     "source": "AEMO NSW1 5-minute prices",
     "url": "https://aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem/aggregated-data"
   }
