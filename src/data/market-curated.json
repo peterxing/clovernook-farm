@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "note": "The Agility Digit 5 entry now says it is still a prototype, with early access in the first half of 2027 and general availability by the end of 2027 (Agility, 15 Dec), and keeps its US$200,000 cost-model price. GPU anchors, the A$7.50 LGC fallback (the 11 Dec weekly close; spot slipped to A$7.30 on 15 Dec), the humanoid price and readiness curves are unchanged, as Ornn's 14 Dec rents held (B300 US$10.59, H200 US$5.65) and no maker changed a list price.",
+  "updated": "2026-12-17",
+  "note": "The Boston Dynamics Atlas entry now reflects its week-long trial at Hyundai's Georgia plant (98% of parts-sequencing jobs done, with help about every 20 minutes) and its goal of real production in 2027. GPU anchors, the A$7.50 LGC fallback, the humanoid price and readiness curves are unchanged, as Ornn's 15 Dec B300 rent eased only to US$10.35, Bargo's H200 rents (US$3.70 spot, US$3.84 reserved) bracket the US$3.80 anchor, and Physical Intelligence's new robot model ran 30-minute home tasks only in lab trials, not deployments.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -233,10 +233,10 @@
         "name": "Boston Dynamics Atlas",
         "maker": "Boston Dynamics",
         "priceUsd": null,
-        "availability": "Not for sale; in early production and tested through an early adopter program (car plants so far); on 17 Nov 2026 GlobalFoundries joined, with testing in its chip fabs from early 2027",
+        "availability": "Not for sale; early deployments run through Boston Dynamics' Early Access Program (car plants, and GlobalFoundries chip fabs from early 2027). A week-long proof of concept at Hyundai's Georgia plant ran whole parts-sequencing jobs with 98% completion and help about every 20 minutes, and Boston Dynamics says Atlas will be ready for real production in 2027 once it works about twice as fast",
         "class": "Full-size electric industrial humanoid",
-        "source": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/",
-        "date": "2026-11-17"
+        "source": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+        "date": "2026-12-16"
       },
       {
         "name": "AGIBOT A3",
