@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "note": "The Boston Dynamics Atlas entry now reflects its week-long trial at Hyundai's Georgia plant (98% of parts-sequencing jobs done, with help about every 20 minutes) and its goal of real production in 2027. GPU anchors, the A$7.50 LGC fallback, the humanoid price and readiness curves are unchanged, as Ornn's 15 Dec B300 rent eased only to US$10.35, Bargo's H200 rents (US$3.70 spot, US$3.84 reserved) bracket the US$3.80 anchor, and Physical Intelligence's new robot model ran 30-minute home tasks only in lab trials, not deployments.",
+  "updated": "2026-12-19",
+  "note": "The work-capable humanoid price rises 14% to US$48,000: Unitree's store now says the US$29,900 H2 list price is not the actual price and the base H2 has no hands or developer access, so the basis is now the developer H2 EDU, in stock in Australia at A$59,990 including GST, plus two US$6,350 Dex5-S hands. The LGC fallback moves to last week's A$7.25 close, and GPU anchors stay because Bargo's H200 rents (US$3.35 spot, US$3.84 reserved) still bracket US$3.80, although Ornn's transacted H200 index fell 30% in a month to US$4.94.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -81,12 +81,12 @@
     }
   },
   "lgc": {
-    "price": 7.5,
-    "date": "2026-12-11",
+    "price": 7.25,
+    "date": "2026-12-18",
     "source": {
       "title": "Ecovantage weekly market update",
       "url": "https://www.ecovantage.com.au/energy-certificate-market-update/",
-      "date": "7-11 Dec 2026"
+      "date": "14-18 Dec 2026"
     }
   },
   "livestock": {
@@ -113,13 +113,13 @@
     }
   },
   "humanoids": {
-    "workCapablePriceUsd": 42000,
+    "workCapablePriceUsd": 48000,
     "priceRefYear": 2026,
     "priceDeclinePctYr": 18,
     "leaseUsdPerMonth": 1500,
     "unitreeH2Anchor": 29900,
-    "basis": "A full-size Unitree H2 (US$29,900) with two Dex5-S dexterous hands (~US$6,350 each) is the cheapest work-capable configuration on open sale. 1X NEO sells at US$20,000 or US$499/month for homes but is teleoperation-assisted.",
-    "outlook": "Unitree's full-size humanoid price has fallen from about US$90,000 (H1) to US$29,900 (H2) as Chinese makers scaled, and 1X began the first home deliveries of NEO in December 2026; dexterous, reliable autonomy for unstructured outdoor work is still the bottleneck. From 29 December 2026 China will require export licences for many four-legged robots and for software and know-how made for any legged robot, which could add paperwork or delays for Chinese humanoids even though two-legged robots themselves are exempt. Expect indoor, repetitive tasks (cleaning, harvesting in rows) first and livestock work last.",
+    "basis": "Unitree's store lists the base H2 at US$29,900 but says that is not the actual price, and the base model has no hands or developer access. The cheapest work-capable configuration a farm can buy today is the developer H2 EDU, in stock in Australia at A$59,990 including GST (about US$35,300 before GST), with two Dex5-S dexterous hands (US$6,350 each). 1X NEO sells at US$20,000 or US$499/month for homes but is teleoperation-assisted.",
+    "outlook": "Unitree's full-size humanoid list price has fallen from about US$90,000 (H1) to US$29,900 (H2) as Chinese makers scaled, though a programmable H2 with dexterous hands still costs about US$48,000, and 1X began the first home deliveries of NEO in December 2026; dexterous, reliable autonomy for unstructured outdoor work is still the bottleneck. From 29 December 2026 China will require export licences for many four-legged robots and for software and know-how made for any legged robot, which could add paperwork or delays for Chinese humanoids even though two-legged robots themselves are exempt. Expect indoor, repetitive tasks (cleaning, harvesting in rows) first and livestock work last.",
     "models": [
       {
         "name": "Unitree R1",
@@ -152,10 +152,19 @@
         "name": "Unitree H2",
         "maker": "Unitree",
         "priceUsd": 29900,
-        "availability": "Listed; order through Unitree sales",
+        "availability": "Listed at US$29,900, but Unitree's store says it isn't sold online and the listed price is not the actual price (quotes come from its sales team); the base version has no hands or developer access",
         "class": "Full-size humanoid (1.8 m)",
-        "source": "https://shop.unitree.com/collections/humanoid-robot",
-        "date": "2026-10-26"
+        "source": "https://shop.unitree.com/products/unitree-h2",
+        "date": "2026-12-19"
+      },
+      {
+        "name": "Unitree H2 EDU",
+        "maker": "Unitree",
+        "priceUsd": 35300,
+        "availability": "In stock in Australia at A$59,990 including GST (Electric Scooters Australia); the developer version adds developer access and an Intel Core i7 development computer, with dexterous hands and up to a Jetson AGX Thor as options. US sellers list it at US$66,800 to US$68,900 including tariffs, and RobotHaus quotes H2 configurations at A$110,110 to A$132,880 including GST",
+        "class": "Full-size developer humanoid (1.82 m, 31 DoF)",
+        "source": "https://electricscootersaustralia.com.au/product/unitree-h2-edu-robotic-humanoid/",
+        "date": "2026-12-19"
       },
       {
         "name": "Unitree H2-X",
@@ -336,6 +345,10 @@
       {
         "title": "1X NEO order page",
         "url": "https://www.1x.tech/order"
+      },
+      {
+        "title": "Electric Scooters Australia: Unitree H2 EDU (A$59,990 including GST, in stock)",
+        "url": "https://electricscootersaustralia.com.au/product/unitree-h2-edu-robotic-humanoid/"
       }
     ]
   }

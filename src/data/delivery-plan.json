@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "note": "Re-checked the 16 steps last checked on 13 Dec: the specialist studies step now says the revised bush fire rules, renamed PBP 2027, are with NSW Government agencies (PBP 2019 still applies), the module and GPU rent sources now cite InfoLink's and Bargo's 16 Dec prices, and no step changed status or duration. At today's lead times the investment decision is 20 Jul 2028 and energisation 4 Oct 2029, with operations from 8 Nov 2029.",
+  "updated": "2026-12-19",
+  "note": "Re-checked the 25 steps last checked on 14 and 15 Dec, plus the DA lodgement step: cabin bookings now notes Airbnb's single 15.5% host fee, DA lodgement cites the A$10.8M Tea Gardens battery DA that MidCoast referred to the regional planning panel, and no step changed status or duration. At today's lead times the investment decision is 22 Jul 2028 and energisation 6 Oct 2029, with operations from 10 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -96,7 +96,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "pre-da",
@@ -176,9 +176,14 @@
           "title": "NSW Planning: local planning panels as at 1 March 2026 (MidCoast has none, so regionally significant DAs there still go to the regional panel)",
           "url": "https://www.planning.nsw.gov.au/sites/default/files/2026-03/list-of-local-planning-panels.pdf",
           "date": "1 Mar 2026"
+        },
+        {
+          "title": "NSW Planning Portal: Tea Gardens battery DA (DA-2026/1271, MidCoast, capital investment value A$10.8M) referred to the Hunter and Central Coast Regional Planning Panel",
+          "url": "https://www.planningportal.nsw.gov.au/planning-panel/battery-energy-storage-system-4",
+          "date": "24 Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-19"
     },
     {
       "id": "da-determined",
@@ -393,7 +398,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "gpu-contract",
@@ -416,7 +421,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "finance",
@@ -481,7 +486,7 @@
           "date": "8 Dec 2026"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "fid",
@@ -530,7 +535,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=finance"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "connection-accept",
@@ -579,7 +584,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=finance"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "long-lead",
@@ -669,7 +674,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "servers-order",
@@ -700,7 +705,7 @@
           "date": "13 Dec 2026"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "detail-design",
@@ -719,7 +724,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=risk"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "cc",
@@ -748,7 +753,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "pic",
@@ -841,7 +846,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=approvals"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "pv-install",
@@ -861,7 +866,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "bess-install",
@@ -881,7 +886,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=energy"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "install-electrical",
@@ -1061,7 +1066,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "servers-install",
@@ -1085,7 +1090,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "gpus-live",
@@ -1109,7 +1114,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-19"
     },
     {
       "id": "gpu-marketplace",
@@ -1155,7 +1160,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "cabins-build",
@@ -1189,13 +1194,13 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "cabin-bookings",
       "stream": "customers",
       "title": "Open cabin bookings",
-      "detail": "List the cabins and take bookings for the first season. The plan needs about {guestNights} guest nights a year ({cabins} cabins at {cabinOcc}% occupancy and {cabinAdr} a night).",
+      "detail": "List the cabins and take bookings for the first season. The plan needs about {guestNights} guest nights a year ({cabins} cabins at {cabinOcc}% occupancy and {cabinAdr} a night). Airbnb now charges most hosts a single 15.5% service fee, so direct bookings through the farm-stay website keep more of each night.",
       "who": "Guests, through a farm-stay website, Airbnb, Booking.com and Stayz",
       "weeks": 12,
       "after": [
@@ -1213,9 +1218,14 @@
           "title": "Airbnb: host your home",
           "url": "https://www.airbnb.com.au/host/homes",
           "date": "2026"
+        },
+        {
+          "title": "Airbnb: how much Airbnb charges hosts (a single 15.5% service fee, paid by hosts, since 2026)",
+          "url": "https://www.airbnb.com.au/resources/hosting-homes/a/how-much-does-airbnb-charge-hosts-288",
+          "date": "13 Oct 2026"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "cabins-open",
@@ -1239,7 +1249,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "greenhouse-build",
@@ -1273,7 +1283,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "produce-buyers",
@@ -1306,7 +1316,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "restock",
@@ -1333,7 +1343,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "egg-buyers",
@@ -1396,7 +1406,7 @@
           "date": "11 Sep 2026"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     },
     {
       "id": "operating",
@@ -1428,7 +1438,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=overview"
         }
       ],
-      "checked": "2026-12-14"
+      "checked": "2026-12-19"
     }
   ],
   "signups": [
