@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "note": "Re-checked the 25 steps last checked on 14 and 15 Dec, plus the DA lodgement step: cabin bookings now notes Airbnb's single 15.5% host fee, DA lodgement cites the A$10.8M Tea Gardens battery DA that MidCoast referred to the regional planning panel, and no step changed status or duration. At today's lead times the investment decision is 22 Jul 2028 and energisation 6 Oct 2029, with operations from 10 Nov 2029.",
+  "updated": "2026-12-20",
+  "note": "Re-checked 28 steps, including every grid-connection step against Essential Energy's current HV and SCADA pages: the survey step now asks for the levels the May 2025 flood reached near the lot (a record 6.45 m at Taree, per the impact assessment Council adopted on 16 Dec), the robot lease step cites Agility's new price of about US$100,000 a year, and no step changed status or duration. At today's lead times the investment decision is 23 Jul 2028 and energisation 7 Oct 2029, with operations from 11 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -27,7 +27,7 @@
           "date": "2025"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "dev-budget",
@@ -52,13 +52,13 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "survey",
       "stream": "approvals",
       "title": "Survey, flood levels and soil tests",
-      "detail": "Detail and level survey; ask Council for the design flood levels (the plan builds to a {fpl} m AHD flood planning level); test the soils for piles and acid sulfate soils.",
+      "detail": "Detail and level survey; ask Council for the design flood levels (the plan builds to a {fpl} m AHD flood planning level) and for any levels recorded near the lot in the May 2025 flood, which set a record 6.45 m peak at Taree; test the soils for piles and acid sulfate soils.",
       "who": "Registered surveyor, geotechnical engineer and MidCoast Council",
       "weeks": 8,
       "after": [
@@ -75,9 +75,19 @@
           "title": "MidCoast Council: flood risk management plans to be updated",
           "url": "https://www.midcoast.nsw.gov.au/Your-Council/Our-news/News-releases/Flood-risk-management-plans-to-be-updated",
           "date": "19 Oct 2026"
+        },
+        {
+          "title": "MidCoast Council: impact assessment of the May 2025 1-in-500-year flood (Taree reached a record 6.45 m)",
+          "url": "https://hdp-au-prod-app-midcst-haveyoursay-files.s3.ap-southeast-2.amazonaws.com/2117/7059/8529/MidCoast_Council_Impact_Assessment_May_2025_1_in_500_Year_Flood_Event.pdf",
+          "date": "2026"
+        },
+        {
+          "title": "MidCoast Council: the 16 December 2026 meeting adopted the May 2025 flood impact assessment",
+          "url": "https://www.midcoast.nsw.gov.au/Your-Council/Council-meetings/Council-meeting-summary/Summary-Council-meeting-16-December-2026",
+          "date": "16 Dec 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "concept",
@@ -116,7 +126,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "studies",
@@ -140,7 +150,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "da-lodge",
@@ -183,7 +193,7 @@
           "date": "24 Nov 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     {
       "id": "da-determined",
@@ -208,7 +218,7 @@
           "date": "28 Oct 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "ee-register",
@@ -226,7 +236,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "ee-prelim",
@@ -254,7 +264,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "ee-investigation",
@@ -274,7 +284,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "ee-studies",
@@ -309,7 +319,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "connection-offer",
@@ -338,7 +348,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "gpu-loi",
@@ -358,19 +368,19 @@
         {
           "title": "Bargo: B200 on-demand, reserved and spot rents",
           "url": "https://www.bargo.ai/gpu/b200",
-          "date": "16 Dec 2026"
+          "date": "19 Dec 2026"
         },
         {
           "title": "Bargo: H200 on-demand, reserved and spot rents",
           "url": "https://www.bargo.ai/gpu/h200",
-          "date": "16 Dec 2026"
+          "date": "19 Dec 2026"
         },
         {
           "title": "Clovernook Farm: GPU rents used by the model (Markets tab)",
           "url": "https://peterxing.github.io/clovernook-farm/#tab=markets"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "servers-quote",
@@ -558,7 +568,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "epc-contract",
@@ -602,10 +612,10 @@
         {
           "title": "Nexus Compute: transformer lead times in 2026 (distribution class up to 5 MVA: 8-14 months)",
           "url": "https://www.nexuscompute.ai/insights/transformer-lead-times-2026",
-          "date": "Nov 2026"
+          "date": "11 May 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "battery-order",
@@ -626,7 +636,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "pv-order",
@@ -647,7 +657,7 @@
           "date": "16 Dec 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "dc-order",
@@ -776,7 +786,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "bees",
@@ -804,7 +814,7 @@
           "date": "2026-27"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "egg-licence",
@@ -827,7 +837,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "site-works",
@@ -912,7 +922,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "connection-works",
@@ -941,7 +951,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "energise",
@@ -973,7 +983,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "lgc-accreditation",
@@ -1015,7 +1025,7 @@
           "date": "17 Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "energy-offtake",
@@ -1040,10 +1050,10 @@
         {
           "title": "Ecovantage: weekly certificate market update",
           "url": "https://www.ecovantage.com.au/energy-certificate-market-update/",
-          "date": "7-11 Dec 2026"
+          "date": "19 Dec 2026"
         }
       ],
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     {
       "id": "dc-build",
@@ -1137,7 +1147,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "homestead-lease",
@@ -1366,13 +1376,13 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     {
       "id": "robot-lease",
       "stream": "procurement",
       "title": "Humanoid robot {robotMode} ({robots} from {robotYear})",
-      "detail": "Robot-as-a-service fees run from US$499 a month for a teleoperated home robot (1X NEO) to about US$8,500 a month for an industrial Agility Digit 5; the plan assumes US${leaseUsd} a month. Start with cabin turnover and greenhouse work, the tasks expected to mature first, so the robot arrives as the cabins open.",
+      "detail": "Robot-as-a-service fees run from US$499 a month for a teleoperated home robot (1X NEO) to about US$100,000 a year (about US$8,300 a month) for an industrial Agility Digit 5 built to work three shifts a day; the plan assumes US${leaseUsd} a month. Start with cabin turnover and greenhouse work, the tasks expected to mature first, so the robot arrives as the cabins open.",
       "who": "Humanoid makers and robot-as-a-service providers",
       "weeks": 8,
       "after": [
@@ -1404,9 +1414,14 @@
           "title": "RoboMorrow: Agility's S-4 cost model for Digit 5 (about US$8,500 a month plus a US$25,000 deployment fee as a service)",
           "url": "https://robomorrow.com/en/agility-robotics-digit-economics-s4-revenue-loss-2026/",
           "date": "11 Sep 2026"
+        },
+        {
+          "title": "The Robot Report: Agility's CFO prices Digit as a service at about US$100,000 a year, depending on the task",
+          "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+          "date": "16 Dec 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     {
       "id": "operating",

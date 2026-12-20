@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "note": "The work-capable humanoid price rises 14% to US$48,000: Unitree's store now says the US$29,900 H2 list price is not the actual price and the base H2 has no hands or developer access, so the basis is now the developer H2 EDU, in stock in Australia at A$59,990 including GST, plus two US$6,350 Dex5-S hands. The LGC fallback moves to last week's A$7.25 close, and GPU anchors stay because Bargo's H200 rents (US$3.35 spot, US$3.84 reserved) still bracket US$3.80, although Ornn's transacted H200 index fell 30% in a month to US$4.94.",
+  "updated": "2026-12-20",
+  "note": "Agility's entry now carries its CFO's 16 Dec price of about US$100,000 a year to rent Digit as a service, and Atlas's entry adds Boston Dynamics' aim of a Hyundai deployment from 2028 after a trial that ran at half a car line's pace. GPU anchors, the US$48,000 humanoid price, the A$7.25 LGC fallback and the readiness curves are unchanged, as Bargo's H200 (US$3.35 spot, US$3.84 reserved) and B200 (US$5.22 spot, US$5.11 reserved) rents still sit around their anchors and no new deployment touched the farm's tasks.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
@@ -224,10 +224,10 @@
         "name": "Agility Digit 5",
         "maker": "Agility Robotics",
         "priceUsd": 200000,
-        "availability": "Still a prototype: early access in the first half of 2027 and general availability by the end of 2027, with more than US$300 million of multiyear orders tied to contract milestones; Agility's S-4 cost model puts it at about US$200,000 to buy plus about US$36,000 a year for software and maintenance, or about US$8,500 a month as a service",
+        "availability": "Still a prototype: Agility said on 15 Dec that early access starts in the first half of 2027 and general availability by the end of 2027, and its first earnings report showed US$300 million of committed orders tied to contract milestones and eight new customer sites in 2026. Its CFO prices Digit as a service at about US$100,000 a year (about US$8,300 a month) depending on the task, for a robot built to work three shifts a day; Agility's S-4 cost model put a purchase at about US$200,000 plus about US$36,000 a year for software and maintenance",
         "class": "Full-size logistics humanoid (totes and bins)",
-        "source": "https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
-        "date": "2026-12-15"
+        "source": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+        "date": "2026-12-16"
       },
       {
         "name": "Apptronik Apollo",
@@ -242,10 +242,10 @@
         "name": "Boston Dynamics Atlas",
         "maker": "Boston Dynamics",
         "priceUsd": null,
-        "availability": "Not for sale; early deployments run through Boston Dynamics' Early Access Program (car plants, and GlobalFoundries chip fabs from early 2027). A week-long proof of concept at Hyundai's Georgia plant ran whole parts-sequencing jobs with 98% completion and help about every 20 minutes, and Boston Dynamics says Atlas will be ready for real production in 2027 once it works about twice as fast",
+        "availability": "Not for sale; early deployments run through Boston Dynamics' Early Access Program (car plants, and GlobalFoundries chip fabs from 2027). In a week-long trial at Hyundai's Georgia plant it completed 98% of parts-sequencing jobs but averaged about 30 parts an hour, half the 60 a car line needs, with help about every 20 minutes; Boston Dynamics aims for production readiness in 2027 and a sequencing deployment at the plant from 2028",
         "class": "Full-size electric industrial humanoid",
-        "source": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
-        "date": "2026-12-16"
+        "source": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+        "date": "2026-12-18"
       },
       {
         "name": "AGIBOT A3",
@@ -349,6 +349,10 @@
       {
         "title": "Electric Scooters Australia: Unitree H2 EDU (A$59,990 including GST, in stock)",
         "url": "https://electricscootersaustralia.com.au/product/unitree-h2-edu-robotic-humanoid/"
+      },
+      {
+        "title": "Agility Robotics: Digit 5 early access in the first half of 2027, general availability by the end of 2027 (15 Dec 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html"
       }
     ]
   }
