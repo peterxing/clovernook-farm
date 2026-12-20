@@ -1,7 +1,7 @@
 import { useApp } from '../state';
 import { Card, Field, Grid, Kpi, Note, Segmented, Toggle, Ext } from '../components';
 import { SiteMap } from '../SiteMap';
-import { site } from '../data';
+import { site, siteGeo } from '../data';
 import { num, kwp, PV_LABEL } from '../format';
 import { fpl } from '../../engine/model';
 import type { PvType } from '../../engine/types';
@@ -14,9 +14,13 @@ export function SiteTab() {
   const p = site.planning;
   return (
     <div className="stack">
-      <Card title="Site and proposed layout" subtitle="NSW aerial imagery (2021, 15 cm) with the cadastral boundary, LiDAR ground levels and the generated array layout. Toggle layers on the right.">
-        <SiteMap result={r} height={640} initialLayers={{ layout: true, labels: true }} />
-      </Card>
+      {siteGeo ? (
+        <Card title="Site and proposed layout" subtitle="NSW aerial imagery (2021, 15 cm) with the cadastral boundary, LiDAR ground levels and the generated array layout. Toggle layers on the right.">
+          <SiteMap geo={siteGeo} result={r} height={640} initialLayers={{ layout: true, labels: true }} />
+        </Card>
+      ) : (
+        <Note tone="info">The site map and layout drawing aren't published. The figures below come from the same row-by-row layout of the array zone.</Note>
+      )}
       <Grid cols={3}>
         <Card title="Array layout">
           <Segmented label="Mounting" value={s.pv.type} onChange={(v) => update((x) => { x.pv.type = v; const [lo, hi] = GCR_RANGE[v]; x.pv.gcr = Math.min(hi, Math.max(lo, x.pv.gcr)); })}
@@ -42,13 +46,13 @@ export function SiteTab() {
         <Card title="Lot facts" subtitle={<>Sources: <Ext href={site.sources[0].url}>NSW cadastre</Ext>, <Ext href={site.sources[1].url}>Planning Portal</Ext>, <Ext href={site.sources[4].url}>5 m LiDAR</Ext></>}>
           <table className="table compact">
             <tbody>
-              <tr><th>Title</th><td>{site.lotPlan}</td></tr>
+              {siteGeo && <tr><th>Title</th><td>{siteGeo.lotPlan}</td></tr>}
               <tr><th>Area</th><td>{site.areaHa.toFixed(2)} ha ({(site.areaHa * 2.471).toFixed(1)} acres), perimeter {num(site.perimeterM)} m</td></tr>
               <tr><th>Zoning</th><td>RU1 {site.zones.RU1.areaHa.toFixed(2)} ha ({p.zoning.RU1?.pct}%) · R5 {site.zones.R5.areaHa.toFixed(2)} ha ({p.zoning.R5?.pct}%) under the {p.lep}</td></tr>
               <tr><th>Minimum lot size</th><td>40 ha (RU1), 1.5 ha (R5): no subdivision potential</td></tr>
               <tr><th>Building height</th><td>{p.maxBuildingHeightM} m maximum</td></tr>
               <tr><th>Ground level</th><td>{e.minM.toFixed(2)}-{e.maxM.toFixed(2)} m AHD, median {e.medianM.toFixed(2)}; {e.haAbove['3']?.toFixed(2)} ha above 3 m (the house block)</td></tr>
-              <tr><th>Design floods</th><td>20% AEP 2.0 · 5% 3.1 · 1% 4.1 · PMF 7.3 m AHD (Cundletown); flood planning level {fpl(s).toFixed(1)} m AHD</td></tr>
+              <tr><th>Design floods</th><td>20% AEP 2.0 · 5% 3.1 · 1% 4.1 · PMF 7.3 m AHD (nearest reporting point); flood planning level {fpl(s).toFixed(1)} m AHD</td></tr>
               <tr><th>Acid sulfate soils</th><td>{site.acidSulfate.map((a) => `${a.cls} ${a.areaHa.toFixed(1)} ha`).join(' · ')}</td></tr>
               <tr><th>Bush fire</th><td>{p.bushfire}</td></tr>
               <tr><th>Other overlays</th><td>Koala Management Area; Coastal Environment Area; airport obstacle surface {p.obstacleLimitationSurfaceM} m; no heritage item</td></tr>

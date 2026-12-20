@@ -1643,9 +1643,9 @@
     "fpi": 132,
     "robotUsd": 48000,
     "unitreeH2": 29900,
-    "recNpv": 1829393,
-    "recIrr": 0.0906,
-    "recCapex": 24033195,
+    "recNpv": 990963,
+    "recIrr": 0.0856,
+    "recCapex": 24632695,
     "recRobots": 1
   }
 ]

@@ -1,18 +1,18 @@
 import type { CapexLine, Climate, FloodItem, Layout, Result, Scenario, YearRow } from './types';
 import type { SiteData } from './site';
 import { HOURS, floodAep, pvProfile, sunGeometry, type PvProfile, type PvProfileConfig, type SunGeometry } from './solar';
-import { layoutArray, toLocal, type LocalFrame, type Ring } from './layout';
+import { layoutArray, type Ring } from './layout';
 import { dispatch, monthOfHour } from './dispatch';
 import { agriculture, homes, homesKwhPerYear, otherLoad } from './landuse';
 import { annuity, irr, npv, payback } from './finance';
 import { robotLeaseUsdPerMonth, robotPriceUsd, robotYears, taskHours } from './robots';
+import { islandAnalysis } from './resilience';
 
 export interface Context {
   site: SiteData;
   climate: Climate;
   prices: number[];
   sun: SunGeometry;
-  frame: LocalFrame;
   zoneKeep: Ring[][];
   zoneAll: Ring[][];
   pvCache: Map<string, PvProfile>;
@@ -24,15 +24,12 @@ export interface Context {
 const CONVENTIONAL_KWDC_PER_HA = 1000;
 
 export function createContext(site: SiteData, climate: Climate, prices: number[]): Context {
-  const frame = site.layout.localFrame;
-  const conv = (polys: SiteData['layout']['arrayZoneKeepTrees']): Ring[][] => polys.map((p) => p.map((r) => r.map((pt) => toLocal(frame, pt))));
   const f = () => new Float64Array(HOURS);
   const ctx: Context = {
     site, climate, prices,
     sun: sunGeometry(climate.lat, climate.lon, climate.irradianceTimeOffsetH ?? 0.5),
-    frame,
-    zoneKeep: conv(site.layout.arrayZoneKeepTrees),
-    zoneAll: conv(site.layout.arrayZoneNoTrees),
+    zoneKeep: site.layout.arrayZoneKeepTrees,
+    zoneAll: site.layout.arrayZoneNoTrees,
     pvCache: new Map(), layoutCache: new Map(), refYield: 0,
     buf: { pvAc: f(), pvDc: f(), gpu: f(), flex: f(), flexKwh: f(), other: f(), pue: f(), price: f() },
   };
@@ -57,7 +54,7 @@ export function getLayout(ctx: Context, s: Scenario): Layout {
   const key = [pv.type, pv.gcr, pv.fillPct, pv.keepTrees, pv.moduleWp, pv.moduleLengthM, pv.moduleWidthM, pv.tiltDeg].join('|');
   let l = ctx.layoutCache.get(key);
   if (!l) {
-    l = layoutArray(pv.keepTrees ? ctx.zoneKeep : ctx.zoneAll, { type: pv.type, gcr: pv.gcr, fillPct: pv.fillPct, moduleWp: pv.moduleWp, moduleLengthM: pv.moduleLengthM, moduleWidthM: pv.moduleWidthM, tiltDeg: pv.tiltDeg, anchor: toLocal(ctx.frame, ctx.site.layout.pad.centre) });
+    l = layoutArray(pv.keepTrees ? ctx.zoneKeep : ctx.zoneAll, { type: pv.type, gcr: pv.gcr, fillPct: pv.fillPct, moduleWp: pv.moduleWp, moduleLengthM: pv.moduleLengthM, moduleWidthM: pv.moduleWidthM, tiltDeg: pv.tiltDeg, anchor: ctx.site.layout.pad.centre });
     if (ctx.layoutCache.size > 500) ctx.layoutCache.clear();
     ctx.layoutCache.set(key, l);
   }
@@ -183,6 +180,15 @@ export function evaluate(s: Scenario, ctx: Context, opts: { series?: boolean } =
   add('poultry', 'Mobile hen houses', 'Agriculture', ag.hens * 45);
   add('homes', `New dwellings (${(s.homes.grannyFlat ? 1 : 0) + s.homes.cabins}) incl. raised floors & services`, 'Homes', hm.capex);
   if (deployIdx === 1 && rb.acquisition === 'buy') add('robots', `${fleet} humanoid robot${fleet === 1 ? '' : 's'} (bought at the start)`, 'Robots', robo.capexFirst);
+  // Resilience: keep the site running through grid, network and supply outages (see the Risk tab).
+  const rs = s.resilience;
+  add('resIsland', 'Island-ready controls (grid-forming inverter, islanding switch, microgrid controller)', 'Resilience', bessKw > 0 ? rs.islandCapex : 0);
+  add('resCyber', 'Control-network security (segmentation, firewalls, hardware keys, offline backups)', 'Resilience', rs.cyberCapex);
+  add('resComms', 'Backup satellite and radio links, offline knowledge server', 'Resilience', rs.commsCapex);
+  add('resWater', 'Water tanks above flood level, treatment and firefighting supply', 'Resilience', rs.waterCapex);
+  add('resStores', `Stores: staples, seed and vet supplies${ag.hens > 0 ? ' and a raised feed silo' : ''}`, 'Resilience', rs.storesCapex + (ag.hens > 0 ? rs.feedSiloCapex : 0));
+  add('resSpares', 'Critical spares and a backup generator', 'Resilience', rs.sparesCapex);
+  add('resSecurity', 'Equipment compound security (fence, cameras, monitored alarm, lighting)', 'Resilience', rs.securityCapex);
   const devCost = fin.developmentFixed + (servers > 0 ? 50000 : 0) + (bessKwh > 0 ? 30000 : 0);
   add('dev', 'Approvals & studies (DA, flood, ASS, glare, bushfire, ecology, acoustic)', 'Site', devCost);
   const subtotal = capex.filter((l) => l.key !== 'servers' && l.key !== 'robots').reduce((a, l) => a + l.amount, 0);
@@ -252,6 +258,7 @@ export function evaluate(s: Scenario, ctx: Context, opts: { series?: boolean } =
       'Homes operating costs': hm.opex * fr,
       'Rates & land tax': (s.site.councilRatesPerYr + s.site.landTaxPerYr) * fi,
       'Flood risk provision': floodProvision * fi,
+      'Resilience upkeep': rs.opexPerYr * fi,
       'Robot fleet': 0,
     };
     if (fleet > 0 && calYear >= dY) {
@@ -308,8 +315,10 @@ export function evaluate(s: Scenario, ctx: Context, opts: { series?: boolean } =
   if (kwac > 5000) warnings.push('Above 5 MW AC: Essential Energy treats this as a large embedded generator and AEMO registration may apply.');
   if (E.pvAcMwh > 0 && E.curtailedMwh / E.pvAcMwh > 0.1) warnings.push(`${Math.round((100 * E.curtailedMwh) / E.pvAcMwh)}% of solar is curtailed: add battery, flexible compute or export capacity.`);
 
+  const island = opts.series ? islandAnalysis(pvAc, gpu, other, { bessKwh, bessKw, rtePct: s.bess.rtePct, minSocPct: s.bess.minSocPct, servers }) : null;
+
   return {
-    scenario: s, layout, pvKwac: kwac, bessKwh, itKw, energy: E, series: disp.series, ag, homes: hm, robots: robo, capex, capexTotal, years,
+    scenario: s, layout, pvKwac: kwac, bessKwh, itKw, energy: E, series: disp.series, island, ag, homes: hm, robots: robo, capex, capexTotal, years,
     npv: npvV, irr: irrV, equityIrr: eqIrr, paybackYears: pb, lcoe: lcoeDen > 0 ? lcoeNum / lcoeDen : 0,
     year1: { revenue: y1Rev, opex: y1Opex, ebitda: y1Rev - y1Opex, revenueByStream: y1.revenue },
     ebitdaPerHa: (y1Rev - y1Opex) / site.areaHa,

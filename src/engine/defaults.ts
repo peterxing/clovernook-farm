@@ -178,6 +178,17 @@ export function baseScenario(): Scenario {
         maintenance: { label: 'Fencing, repairs & grounds', midYear: 2031, steepness: 0.7, wage: 45, costed: false },
       },
     },
+    resilience: {
+      islandCapex: 120000,
+      cyberCapex: 40000,
+      commsCapex: 25000,
+      waterCapex: 60000,
+      storesCapex: 15000,
+      feedSiloCapex: 25000,
+      sparesCapex: 150000,
+      securityCapex: 110000,
+      opexPerYr: 18000,
+    },
     finance: {
       years: 25,
       startYear: 2027,

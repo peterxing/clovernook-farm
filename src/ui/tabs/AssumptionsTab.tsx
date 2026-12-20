@@ -6,7 +6,7 @@ import { defaultScenario, marketApplied } from '../../engine/defaults';
 import type { GpuModel, Scenario } from '../../engine/types';
 import { num } from '../format';
 
-const GROUPS: ParamGroup[] = ['Solar', 'Battery', 'Grid & market', 'Compute', 'Agriculture', 'Homes', 'Robots', 'Site & flood', 'Finance'];
+const GROUPS: ParamGroup[] = ['Solar', 'Battery', 'Grid & market', 'Compute', 'Agriculture', 'Homes', 'Robots', 'Resilience', 'Site & flood', 'Finance'];
 
 function ParamInput({ value, min, max, step, onChange }: { value: number; min: number; max: number; step: number; onChange: (v: number) => void }) {
   const [text, setText] = useState<string | null>(null);

@@ -2,7 +2,7 @@
   "name": "clovernook-farm",
   "private": true,
   "version": "1.0.0",
-  "description": "Open planning platform for 18 Clovernook Drive, Cundletown NSW: agrivoltaic solar, battery, GPU compute, grazing, crops and rental homes on one 13.2 ha floodplain lot.",
+  "description": "Open planning platform for a 13.2 ha Manning River floodplain lot in NSW: agrivoltaic solar, battery, GPU compute, grazing, crops and rental homes on one lot.",
   "license": "MIT",
   "type": "module",
   "scripts": {

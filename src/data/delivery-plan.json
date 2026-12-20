@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-20",
-  "note": "Re-checked 28 steps, including every grid-connection step against Essential Energy's current HV and SCADA pages: the survey step now asks for the levels the May 2025 flood reached near the lot (a record 6.45 m at Taree, per the impact assessment Council adopted on 16 Dec), the robot lease step cites Agility's new price of about US$100,000 a year, and no step changed status or duration. At today's lead times the investment decision is 23 Jul 2028 and energisation 7 Oct 2029, with operations from 11 Nov 2029.",
+  "note": "Added a resilience workstream (island-ready controls, separated control networks, backup comms, water, stores and spares, a secured equipment compound, a resident site manager, a community emergency role, insurance and payment continuity, and a 72-hour island test) and took the site's location and layout out of the public plan. None of the new steps is on the critical path: at today's lead times the investment decision is 23 Jul 2028 and energisation 7 Oct 2029, with operations from 11 Nov 2029.",
   "startDate": null,
   "steps": [
     {
       "id": "site-option",
       "stream": "commitments",
       "title": "Secure the site with a conditional option to buy",
-      "detail": "The property changed hands on 7 April 2026 and isn't listed. Offer the owner an option to buy at about {landPrice}, conditional on development consent and a grid connection offer, with access for surveys in the meantime; a long lease with an option to buy is the fallback.",
-      "who": "Owner of 18 Clovernook Drive, with a conveyancer",
+      "detail": "The site isn't listed for sale. Offer the owner an option to buy at about {landPrice}, conditional on development consent and a grid connection offer, with access for surveys in the meantime; a long lease with an option to buy is the fallback.",
+      "who": "The landowner, with a conveyancer",
       "weeks": 12,
       "after": [],
       "needs": [
@@ -17,14 +17,9 @@
       "status": "todo",
       "sources": [
         {
-          "title": "OnTheHouse: 18 Clovernook Drive sold on 7 Apr 2026 for A$1,150,000 (listed Jan 2025 at A$1,250,000)",
-          "url": "https://www.onthehouse.com.au/property/nsw/cundletown-2430/18-clovernook-dr-cundletown-nsw-2430-14330178",
-          "date": "Apr 2026"
-        },
-        {
-          "title": "Homely: 'Clover Downs' sale listing, 32 acres",
-          "url": "https://www.homely.com.au/homes/18-clovernook-drive-cundletown-nsw-2430/11759719",
-          "date": "2025"
+          "title": "Revenue NSW: contracts involving put and call options (duty on option fees)",
+          "url": "https://www.revenue.nsw.gov.au/property-professionals-resource-centre/guides-rulings-cpns/topics/contracts-for-sale-of-land-and-transfers/contract-arrangements",
+          "date": "May 2026"
         }
       ],
       "checked": "2026-12-20"
@@ -102,7 +97,7 @@
       "status": "todo",
       "sources": [
         {
-          "title": "Clovernook Farm: layout on the real lot (Site & layout tab)",
+          "title": "Clovernook Farm: array layout figures (Site & layout tab)",
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
@@ -132,7 +127,7 @@
       "id": "studies",
       "stream": "approvals",
       "title": "Specialist studies",
-      "detail": "Flood impact and risk, acid sulfate soils management, bush fire assessment to Planning for Bush Fire Protection 2019 (still the legislated version; the revised draft, now called PBP 2027, is with NSW Government agencies after its August-September 2026 exhibition and may apply by the time the DA is lodged), glint and glare for Taree Airport, biodiversity and koalas, noise from cooling and inverters, traffic and visual impact.",
+      "detail": "Flood impact and risk, acid sulfate soils management, bush fire assessment to Planning for Bush Fire Protection 2019 (still the legislated version; the revised draft, now called PBP 2027, is with NSW Government agencies after its August-September 2026 exhibition and may apply by the time the DA is lodged), glint and glare for the nearby airport, biodiversity and koalas, noise from cooling and inverters, traffic and visual impact.",
       "who": "Flood, soils, bush fire, glare, ecology, acoustic, traffic and visual consultants",
       "weeks": 16,
       "after": [
@@ -472,11 +467,12 @@
       "id": "epc-tender",
       "stream": "procurement",
       "title": "Tender the construction works",
-      "detail": "Fixed-price tenders, valid until the investment decision, for the {kwdc} {pvType} array, the {bessKw} / {bessKwh} battery, the flood-raised platform and the HV works.",
+      "detail": "Fixed-price tenders, valid until the investment decision, for the {kwdc} {pvType} array, the {bessKw} / {bessKwh} battery with island-ready controls, the flood-raised platform and the HV works.",
       "who": "Solar, battery and civil contractors",
       "weeks": 12,
       "after": [
-        "da-lodge"
+        "da-lodge",
+        "island-design"
       ],
       "status": "todo",
       "sources": [
@@ -586,6 +582,7 @@
         "pvRaise",
         "bess",
         "pad",
+        "resIsland",
         "contingency"
       ],
       "sources": [
@@ -964,7 +961,8 @@
         "connection-works",
         "install-electrical",
         "pv-install",
-        "bess-install"
+        "bess-install",
+        "cyber-ot"
       ],
       "variants": [
         {
@@ -1088,7 +1086,8 @@
       "after": [
         "servers-order",
         "dc-build",
-        "energise"
+        "energise",
+        "security"
       ],
       "needs": [
         "compute"
@@ -1337,7 +1336,8 @@
       "weeks": 6,
       "after": [
         "pv-install",
-        "pic"
+        "pic",
+        "supplies"
       ],
       "status": "todo",
       "capex": [
@@ -1443,7 +1443,10 @@
         "energy-offtake",
         "lgc-accreditation",
         "robot-lease",
-        "bees"
+        "bees",
+        "island-test",
+        "community",
+        "continuity"
       ],
       "status": "todo",
       "milestone": true,
@@ -1454,6 +1457,293 @@
         }
       ],
       "checked": "2026-12-19"
+    },
+    {
+      "id": "opsec",
+      "stream": "resilience",
+      "title": "Keep the site's location and security details out of public material",
+      "detail": "Publish the plan without the street address, title, coordinates, site map or equipment layout, and keep security arrangements, stock levels and contacts out of public files. Opposition to data centres is growing, so the GPU hall should be hard to find and map.",
+      "who": "Owner",
+      "weeks": 1,
+      "after": [],
+      "status": "done",
+      "done": "2026-12-20",
+      "sources": [
+        {
+          "title": "ACLED: US data centre unrest (more than 340 anti-data-centre protests since 2025)",
+          "url": "https://acleddata.com/report/us-data-center-unrest-causing-political-and-commercial-risks-and-it-shows-no-signs-stopping",
+          "date": "Sep 2026"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "island-design",
+      "stream": "resilience",
+      "title": "Design the plant to keep running when the grid is down",
+      "detail": "Specify a grid-forming battery inverter, an automatic islanding switch and a microgrid controller so the {bessKw} / {bessKwh} battery and the solar can carry the site on their own, and agree the islanding arrangement with Essential Energy. Load tiers: homes, water, comms, security and farm loads first. With no grid at all, the model keeps those supplied through the whole year, and a full battery carries them for {islandDays} days without sun.",
+      "who": "Electrical designer and battery supplier",
+      "weeks": 4,
+      "after": [
+        "concept"
+      ],
+      "variants": [
+        {
+          "needs": [
+            "compute"
+          ],
+          "detail": "Specify a grid-forming battery inverter, an automatic islanding switch and a microgrid controller so the {bessKw} / {bessKwh} battery and the solar can carry the site on their own, and agree the islanding arrangement with Essential Energy. Load tiers: homes, water, comms, security and farm loads first, then {islandServers} of the {servers} GPU servers, which is what the model can carry through the whole year with no grid at all; the rest shut down first. A full battery carries the essentials for {islandDays} days without sun."
+        }
+      ],
+      "status": "todo",
+      "sources": [
+        {
+          "title": "AEMO: Voluntary Specification for Grid-forming Inverters (islanding to be agreed with the network)",
+          "url": "https://aemo.com.au/-/media/files/initiatives/primary-frequency-response/2023/gfm-voluntary-spec.pdf",
+          "date": "May 2023"
+        },
+        {
+          "title": "Essential Energy: emergency backstop and SCADA requirements",
+          "url": "https://www.essentialenergy.com.au/our-network/connecting-to-the-network/Emergency-backstop-and-SCADA-requirements",
+          "date": "2026"
+        },
+        {
+          "title": "Clovernook Farm: running as an island (Risk tab)",
+          "url": "https://peterxing.github.io/clovernook-farm/#tab=risk"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "cyber-ot",
+      "stream": "resilience",
+      "title": "Separate and harden the control networks",
+      "detail": "Plant controls, GPUs, homes and guests on separate networks; no inbound internet to the plant controls; suppliers' remote access off unless switched on for a job; local control that works without supplier clouds. An independent check of the inverters and batteries for undocumented radios, robots on their own network, hardware security keys and a verification step for any remote instruction, offline backups, and printed instructions for running the plant by hand.",
+      "who": "Operational-technology security specialist, with the electrical designer",
+      "weeks": 6,
+      "after": [
+        "detail-design"
+      ],
+      "status": "todo",
+      "capex": [
+        "resCyber"
+      ],
+      "commitAt": "start",
+      "sources": [
+        {
+          "title": "Australian Signals Directorate: Principles of operational technology cyber security",
+          "url": "https://www.cyber.gov.au/publication/principles-of-operational-technology-cyber-security",
+          "date": "2024"
+        },
+        {
+          "title": "Reuters: rogue communication devices found in Chinese solar inverters and batteries",
+          "url": "https://ca.finance.yahoo.com/news/ghost-machine-rogue-communication-devices-050547158.html",
+          "date": "14 May 2025"
+        },
+        {
+          "title": "IEEE RAS: Bluetooth exploit allows takeover of fleets of Unitree robots",
+          "url": "https://www.ieee-ras.org/news/exploit-allows-for-takeover-of-fleets-of-unitree-robots/",
+          "date": "Sep 2025"
+        },
+        {
+          "title": "ABC News: the wave of cyber attacks on Australian businesses (including an online banking outage)",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+          "date": "11 Dec 2026"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "comms",
+      "stream": "resilience",
+      "title": "Backup communications and an offline knowledge server",
+      "detail": "Two satellite internet services on separate accounts alongside the fibre, UHF radios, a satellite messenger and a LoRa mesh shared with neighbours, all on backed-up power. A local server keeps offline reference material (encyclopaedia, maps, equipment manuals, first aid) and open-weight AI models that run without the internet. The May 2025 flood destroyed a local mobile site and cut NBN services across the region.",
+      "who": "Network installer",
+      "weeks": 4,
+      "after": [
+        "site-works"
+      ],
+      "status": "todo",
+      "capex": [
+        "resComms"
+      ],
+      "commitAt": "start",
+      "sources": [
+        {
+          "title": "MidCoast Council: impact assessment of the May 2025 1-in-500-year flood (Taree reached a record 6.45 m)",
+          "url": "https://hdp-au-prod-app-midcst-haveyoursay-files.s3.ap-southeast-2.amazonaws.com/2117/7059/8529/MidCoast_Council_Impact_Assessment_May_2025_1_in_500_Year_Flood_Event.pdf",
+          "date": "2026"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "supplies",
+      "stream": "resilience",
+      "title": "Water, stores and spares",
+      "detail": "About 150 kL of drinking-water tanks anchored above the flood planning level with filtration and UV, a dedicated firefighting tank and pump, a year of staples for residents, seed and vet stock, critical inverter, battery, controller and network spares, and a small backup generator with a month of fuel.",
+      "who": "Farm manager and suppliers",
+      "weeks": 8,
+      "after": [
+        "epc-contract"
+      ],
+      "variants": [
+        {
+          "needs": [
+            "poultry"
+          ],
+          "detail": "About 150 kL of drinking-water tanks anchored above the flood planning level with filtration and UV, a dedicated firefighting tank and pump, a raised silo for {feedTonnes} t of layer feed (about 45 days: {hens} hens eat around {feedKgDay} a day), a year of staples for residents, seed and vet stock, critical inverter, battery, controller and network spares, and a small backup generator with a month of fuel."
+        }
+      ],
+      "status": "todo",
+      "capex": [
+        "resWater",
+        "resStores",
+        "resSpares"
+      ],
+      "commitAt": "start",
+      "sources": [
+        {
+          "title": "NSW Health: managing rainwater tanks for safe drinking water",
+          "url": "https://www.health.nsw.gov.au/environment/water/Pages/rainwater.aspx",
+          "date": "Sep 2026"
+        },
+        {
+          "title": "NSW RFS: Planning for Bush Fire Protection 2019 (water for firefighting)",
+          "url": "https://www.rfs.nsw.gov.au/__data/assets/pdf_file/0005/174272/Planning-for-Bush-Fire-Protection-2019.pdf",
+          "date": "Nov 2019"
+        },
+        {
+          "title": "NSW Government: Get Ready Business",
+          "url": "https://www.nsw.gov.au/emergency/get-ready/get-ready-business",
+          "date": "Nov 2025"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "security",
+      "stream": "resilience",
+      "title": "Secure the equipment compound",
+      "detail": "Fence the raised platform, tanks and stores as one compound, with thermal cameras recording on site and over satellite, a monitored alarm and lighting, following the NSW Police farm security assessment. Nothing on site advertises what is inside. The approach is to deter, detect and delay intruders and call police, with people safe before property.",
+      "who": "Security installer",
+      "weeks": 6,
+      "after": [
+        "site-works"
+      ],
+      "status": "todo",
+      "capex": [
+        "resSecurity"
+      ],
+      "commitAt": "start",
+      "sources": [
+        {
+          "title": "NSW Police Force: Farm Security Assessment",
+          "url": "https://www.police.nsw.gov.au/__data/assets/pdf_file/0007/9844/Farm_Security_Assessment.pdf",
+          "date": "2023"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "site-manager",
+      "stream": "resilience",
+      "title": "Appoint a resident site manager",
+      "detail": "A manager household living on site, with a profit share and written authority to switch to island mode, shed load, lock down or evacuate without waiting for the owner, and a deputy who can do the same. Both trained in first aid, flood and fire response and running the plant by hand.",
+      "who": "Owner",
+      "weeks": 12,
+      "after": [
+        "fid"
+      ],
+      "status": "todo",
+      "sources": [
+        {
+          "title": "NSW SES: business emergency planning",
+          "url": "https://www.ses.nsw.gov.au/plan-and-prepare/business-emergency-planning",
+          "date": "2026"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "community",
+      "stream": "resilience",
+      "title": "Agree the farm's role in local emergencies",
+      "detail": "Offer the site as a neighbourhood point for power, charging, water and internet during outages, agreed with NSW SES and MidCoast Council's local emergency management committee; hire and train local people; and set a community benefit from the solar and GPU income. Local support is the best protection when times are hard, and opposition to data centres is growing.",
+      "who": "Owner, NSW SES and MidCoast Council",
+      "weeks": 8,
+      "after": [
+        "da-determined"
+      ],
+      "status": "todo",
+      "sources": [
+        {
+          "title": "NSW SES: business emergency planning",
+          "url": "https://www.ses.nsw.gov.au/plan-and-prepare/business-emergency-planning",
+          "date": "2026"
+        },
+        {
+          "title": "ACLED: US data centre unrest (more than 340 anti-data-centre protests since 2025)",
+          "url": "https://acleddata.com/report/us-data-center-unrest-causing-political-and-commercial-risks-and-it-shows-no-signs-stopping",
+          "date": "Sep 2026"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "continuity",
+      "stream": "resilience",
+      "title": "Insurance and payment continuity",
+      "detail": "Cover for flood, riot and civil commotion, and cyber events including business interruption, with the exclusions checked; accounts with two banks and credit with key suppliers so wages, feed and fuel can still be paid when a bank or payment system is down.",
+      "who": "Owner, with an insurance broker",
+      "weeks": 4,
+      "after": [
+        "fid"
+      ],
+      "status": "todo",
+      "sources": [
+        {
+          "title": "business.gov.au: types of business insurance (business interruption, cyber)",
+          "url": "https://business.gov.au/risk-management/insurance/types-of-business-insurance",
+          "date": "Nov 2024"
+        },
+        {
+          "title": "ABC News: the wave of cyber attacks on Australian businesses (including an online banking outage)",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+          "date": "11 Dec 2026"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "island-test",
+      "stream": "resilience",
+      "title": "Island-mode test and emergency runbook",
+      "detail": "Before handover, run the site with the grid and internet disconnected for 72 hours, then repeat the drill every quarter. The runbook sets out alert levels and their triggers, who decides, which loads are shed in which order, and how to restart.",
+      "who": "Site manager, electrical contractor and battery supplier",
+      "weeks": 2,
+      "after": [
+        "energise",
+        "cyber-ot",
+        "comms",
+        "security",
+        "supplies",
+        "site-manager"
+      ],
+      "status": "todo",
+      "sources": [
+        {
+          "title": "NSW SES: business emergency planning",
+          "url": "https://www.ses.nsw.gov.au/plan-and-prepare/business-emergency-planning",
+          "date": "2026"
+        },
+        {
+          "title": "AEMO: Voluntary Specification for Grid-forming Inverters (islanding to be agreed with the network)",
+          "url": "https://aemo.com.au/-/media/files/initiatives/primary-frequency-response/2023/gfm-voluntary-spec.pdf",
+          "date": "May 2023"
+        }
+      ],
+      "checked": "2026-12-20"
     }
   ],
   "signups": [

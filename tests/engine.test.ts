@@ -9,13 +9,14 @@ import { defaultScenario } from '../src/engine/defaults';
 import { sunGeometry, floodAep } from '../src/engine/solar';
 import { irr, npv, payback, annuity } from '../src/engine/finance';
 import { layoutArray, polygonsArea, type Ring } from '../src/engine/layout';
+import { islandAnalysis } from '../src/engine/resilience';
 
 const site = siteJson as unknown as SiteData;
 const climate = climateJson as unknown as Climate;
 const ctx = createContext(site, climate, pricesJson.price);
 
 describe('sun geometry', () => {
-  const sun = sunGeometry(-31.8684, 152.5161, 0.5);
+  const sun = sunGeometry(climate.lat, climate.lon, 0.5);
   const noonIdx = (doy: number) => {
     // find the hour with the highest sun on that day
     let best = 0, bi = 0;
@@ -52,7 +53,7 @@ describe('finance helpers', () => {
     expect(annuity(1000, 0, 10)).toBeCloseTo(100, 6);
     expect(annuity(1000, 10, 1)).toBeCloseTo(1100, 6);
   });
-  it('flood AEP follows the Manning FRMS&P design levels at Cundletown', () => {
+  it('flood AEP follows the Manning FRMS&P design levels at the nearest reporting point', () => {
     expect(floodAep(2.0)).toBeCloseTo(0.2, 6);
     expect(floodAep(3.1)).toBeCloseTo(0.05, 6);
     expect(floodAep(4.1)).toBeCloseTo(0.01, 6);
@@ -134,5 +135,46 @@ describe('site model', () => {
     expect(r.years).toHaveLength(25);
     expect(r.ag.dse).toBeGreaterThan(0);
     expect(r.layout.kwdc).toBeGreaterThan(1000);
+  });
+
+  it('adds the resilience measures to capex (with contingency) and upkeep to opex', () => {
+    const s = defaultScenario();
+    const none = structuredClone(s);
+    for (const k of Object.keys(none.resilience) as (keyof typeof none.resilience)[]) none.resilience[k] = 0;
+    const a = evaluate(s, ctx), b = evaluate(none, ctx);
+    const lines = a.capex.filter((l) => l.group === 'Resilience');
+    expect(lines.length).toBeGreaterThanOrEqual(6);
+    expect(b.capex.some((l) => l.group === 'Resilience')).toBe(false);
+    const sum = lines.reduce((x, l) => x + l.amount, 0);
+    expect(a.capexTotal - b.capexTotal).toBeCloseTo(sum * (1 + s.finance.contingencyPct / 100), 0);
+    expect(a.years[0].opex['Resilience upkeep']).toBeCloseTo(s.resilience.opexPerYr, 6);
+  });
+});
+
+describe('island mode', () => {
+  // 100 kW of sun from 8 am to 4 pm, a 10 kW essential load and two 10 kW servers; 400 kWh battery, lossless.
+  const day = (f: (h: number) => number) => Float64Array.from({ length: 24 * 30 }, (_, i) => f(i % 24));
+  const pv = day((h) => (h >= 8 && h < 16 ? 100 : 0)), other = day(() => 10), gpu = day(() => 20);
+  const o = { bessKwh: 400, bessKw: 100, rtePct: 100, minSocPct: 0, servers: 2 };
+
+  it('keeps the essentials and as many servers as the battery can carry overnight', () => {
+    const x = islandAnalysis(pv, gpu, other, o);
+    expect(x.essentialSecure).toBe(true);
+    expect(x.serversCarried).toBe(1); // 16 h x 20 kW = 320 kWh fits the battery; 16 h x 30 kW = 480 kWh doesn't
+    expect(x.shortfallAllPct).toBeGreaterThan(0);
+    expect(x.essentialKw).toBeCloseTo(10, 6);
+    expect(x.batteryDays).toBeCloseTo(400 / 240, 6);
+  });
+
+  it('carries nothing without a battery', () => {
+    const x = islandAnalysis(pv, gpu, other, { ...o, bessKwh: 0, bessKw: 0 });
+    expect(x.essentialSecure).toBe(false);
+    expect(x.serversCarried).toBe(0);
+  });
+
+  it('is reported with the hourly series', () => {
+    expect(evaluate(defaultScenario(), ctx).island).toBeNull();
+    const r = evaluate(defaultScenario(), ctx, { series: true });
+    expect(r.island!.serversCarried).toBeLessThanOrEqual(r.scenario.compute.servers);
   });
 });

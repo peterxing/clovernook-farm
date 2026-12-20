@@ -1,9 +1,13 @@
 // Rebuilds src/data/*.json from public sources. Raw downloads are cached in scripts/.cache.
 // Usage: node scripts/build-data.mjs [--refresh]
+// The site's location (address point, weather point, airport and the digitised layout features) is read from
+// scripts/site.local.json, which is gitignored; scripts/site.local.example.json shows the format. The full site data
+// goes to src/data/site.private.json (gitignored) and a location-free copy to src/data/site.json (see site-public.mjs).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as turf from '@turf/turf';
+import { coarse, publicSite } from './site-public.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const cache = path.join(here, '.cache');
@@ -11,7 +15,13 @@ const outDir = path.join(here, '..', 'src', 'data');
 const refresh = process.argv.includes('--refresh');
 fs.mkdirSync(path.join(cache, 'aemo'), { recursive: true });
 
-const ADDRESS_POINT = [152.5164704519641, -31.868618748920536];
+const configFile = path.join(here, 'site.local.json');
+if (!fs.existsSync(configFile)) {
+  console.error('Missing scripts/site.local.json: copy scripts/site.local.example.json and fill in the site.');
+  process.exit(1);
+}
+const SITE = JSON.parse(fs.readFileSync(configFile, 'utf8'));
+const ADDRESS_POINT = SITE.addressPoint;
 const CADASTRE = 'https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8';
 const PLANNING = 'https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer';
 const PROTECTION = 'https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Protection/MapServer';
@@ -121,11 +131,12 @@ const rect = (cx, cy, w, h, angleDeg = 0) => {
   const pts = [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2], [-w / 2, -h / 2]].map(([x, y]) => L([cx + x * c - y * s, cy + x * s + y * c]));
   return turf.polygon([pts]);
 };
-// Edges digitised from the cadastre (local metres): north boundary, and the south edge of the RU1 paddock.
-const northLine = turf.lineString([L([0, 439]), L([444, 373])]);
-const southLine = turf.lineString([L([2, 130]), L([82, 171]), L([259, 100]), L([399, 79])]);
-const damCentre = L([40, 254]);
-const trees = turf.polygon([[L([168, 196]), L([214, 186]), L([256, 214]), L([262, 262]), L([236, 296]), L([186, 292]), L([160, 250]), L([168, 196])]]);
+// Edges and features digitised from the cadastre and imagery (local metres), from the site config.
+const LAY = SITE.layout;
+const northLine = turf.lineString(LAY.northLine.map(L));
+const southLine = turf.lineString(LAY.southLine.map(L));
+const damCentre = L(LAY.dam.centre);
+const trees = turf.polygon([LAY.trees.map(L)]);
 
 let arrayBase = clean(turf.buffer(ru1, -10, { units: 'meters' }));
 arrayBase = diff(arrayBase, turf.buffer(northLine, 40, { units: 'meters' }));
@@ -134,12 +145,13 @@ arrayBase = diff(arrayBase, turf.circle(damCentre, 25, { units: 'meters' }));
 const arrayNoTrees = clean(arrayBase, 2000);
 const arrayKeepTrees = clean(diff(arrayBase, turf.buffer(trees, 8, { units: 'meters' })), 2000);
 
-const padCentre = [218, 134];
-const lineAngle = (Math.atan2(100 - 171, 259 - 82) * 180) / Math.PI; // R5/RU1 boundary bearing
+const [, sa, sb] = LAY.southLine;
+const lineAngle = (Math.atan2(sb[1] - sa[1], sb[0] - sa[0]) * 180) / Math.PI; // R5/RU1 boundary bearing
+const lotPlan = `Lot ${lot.properties.lotnumber} ${lot.properties.planlabel}`;
 const site = {
   generated: new Date().toISOString().slice(0, 10),
-  address: '18 Clovernook Drive, Cundletown NSW 2430',
-  lotPlan: `Lot ${lot.properties.lotnumber} ${lot.properties.planlabel}`,
+  address: SITE.address,
+  lotPlan,
   addressPoint: ADDRESS_POINT.map((v) => round(v, 7)),
   centroid: turf.centroid(lot).geometry.coordinates.map((v) => round(v, 7)),
   areaHa: round(lotArea / 1e4, 3),
@@ -173,20 +185,20 @@ const site = {
     arrayZoneKeepTreesHa: round(turf.area(arrayKeepTrees) / 1e4, 3),
     arrayZoneNoTreesHa: round(turf.area(arrayNoTrees) / 1e4, 3),
     trees: trees.geometry.coordinates.map(ringRound),
-    dam: { centre: damCentre, radiusM: 15 },
-    house: L([172, 40]),
-    pad: { centre: L(padCentre), angleDeg: round(lineAngle, 1) },
-    refugeMound: { centre: L([72, 197]), angleDeg: round((Math.atan2(41, 80) * 180) / Math.PI, 1) },
-    greenhouse: { centre: L([165, 162]), angleDeg: round(lineAngle, 1) },
-    grannyFlat: L([205, 66]),
-    cabins: [[284, 112], [306, 109], [328, 106], [350, 103], [372, 99], [392, 96]].map(L),
-    accessTrack: [L([158, 30]), L([196, 92]), L([240, 118]), L([300, 98]), L([400, 86])],
+    dam: { centre: damCentre, radiusM: LAY.dam.radiusM },
+    house: L(LAY.house),
+    pad: { centre: L(LAY.pad), angleDeg: round(lineAngle, 1) },
+    refugeMound: { centre: L(LAY.refugeMound.centre), angleDeg: LAY.refugeMound.angleDeg },
+    greenhouse: { centre: L(LAY.greenhouse), angleDeg: round(lineAngle, 1) },
+    grannyFlat: L(LAY.grannyFlat),
+    cabins: LAY.cabins.map(L),
+    accessTrack: LAY.accessTrack.map(L),
     northBufferLine: northLine.geometry.coordinates,
     localFrame: { originLon: round(bx0, 7), originLat: round(by0, 7), mPerDegLon: round(kx, 3), mPerDegLat: ky },
   },
-  airport: { name: 'Taree Airport (YTRE)', lonLat: [152.5139, -31.8886] },
+  airport: SITE.airport,
   sources: [
-    { name: 'NSW Spatial Services cadastre (Lot 43 DP825601)', url: CADASTRE },
+    { name: `NSW Spatial Services cadastre (${lotPlan})`, url: CADASTRE },
     { name: 'NSW Planning Portal EPI layers (zoning, lot size, height)', url: PLANNING },
     { name: 'NSW Planning Portal protection layers (acid sulfate soils, OLS)', url: PROTECTION },
     { name: 'NSW Planning Portal hazard layers (bush fire prone land, flood planning)', url: HAZARD },
@@ -194,11 +206,13 @@ const site = {
   ],
 };
 void rect;
-fs.writeFileSync(path.join(outDir, 'site.json'), JSON.stringify(site));
-console.log('site.json', (fs.statSync(path.join(outDir, 'site.json')).size / 1024).toFixed(0), 'KB; lot', site.areaHa, 'ha; array zone (keep trees)', site.layout.arrayZoneKeepTreesHa, 'ha; (no trees)', site.layout.arrayZoneNoTreesHa, 'ha');
+fs.writeFileSync(path.join(outDir, 'site.private.json'), JSON.stringify(site));
+fs.writeFileSync(path.join(outDir, 'site.json'), JSON.stringify(publicSite(site)));
+console.log('site.json', (fs.statSync(path.join(outDir, 'site.json')).size / 1024).toFixed(0), 'KB (public); site.private.json', (fs.statSync(path.join(outDir, 'site.private.json')).size / 1024).toFixed(0), 'KB; lot', site.areaHa, 'ha; array zone (keep trees)', site.layout.arrayZoneKeepTreesHa, 'ha; (no trees)', site.layout.arrayZoneNoTreesHa, 'ha');
 
 // ---------- Climate: PVGIS TMY (ERA5) ----------
-const tmy = JSON.parse(await cached('pvgis_tmy.json', () => getText(`${PVGIS}?lat=-31.8684&lon=152.5161&outputformat=json`)));
+const W = SITE.weatherPoint;
+const tmy = JSON.parse(await cached('pvgis_tmy.json', () => getText(`${PVGIS}?lat=${W.lat}&lon=${W.lon}&outputformat=json`)));
 const hours = tmy.outputs.tmy_hourly;
 const N = 8760;
 const climate = { ghi: new Array(N), dni: new Array(N), dhi: new Array(N), tamb: new Array(N), wind: new Array(N), rh: new Array(N) };
@@ -222,8 +236,8 @@ hours.forEach((h, k) => {
 });
 const climateOut = {
   source: 'PVGIS 5.3 typical meteorological year (PVGIS-ERA5, 2005-2023), European Commission JRC; beam/diffuse split calibrated to NASA POWER climatology',
-  url: `${PVGIS}?lat=-31.8684&lon=152.5161`,
-  lat: -31.8684, lon: 152.5161, timezone: 'AEST (UTC+10), hour-beginning index 0..8759',
+  url: `${PVGIS}?lat=${coarse(W.lat)}&lon=${coarse(W.lon)}`,
+  lat: coarse(W.lat), lon: coarse(W.lon), timezone: 'AEST (UTC+10), hour-beginning index 0..8759',
   irradianceTimeOffsetH: tmy.inputs.location.irradiance_time_offset ?? 0.5,
   dniScale: Math.round(dniScale * 1000) / 1000,
   monthsSelected: tmy.outputs.months_selected,

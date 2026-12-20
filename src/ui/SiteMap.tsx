@@ -2,9 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Result } from '../engine/types';
+import type { SiteGeo } from '../engine/site';
 import { padAreaM2, fpl } from '../engine/model';
 import { toLonLat, toLocal, type LocalFrame } from '../engine/layout';
-import { site } from './data';
 import { num } from './format';
 
 type LayerKey = 'zoning' | 'flood' | 'ass' | 'layout' | 'labels';
@@ -39,7 +39,8 @@ function rect(frame: LocalFrame, centre: [number, number], w: number, h: number,
   return [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2]].map(([x, y]) => ll(toLonLat(frame, [c[0] + x * cs - y * sn, c[1] + x * sn + y * cs])));
 }
 
-export function SiteMap({ result, height = 560, initialLayers, showControls = true }: { result: Result; height?: number; initialLayers?: Partial<Record<LayerKey, boolean>>; showControls?: boolean }) {
+/** The geo-referenced site map. Only rendered where the private site file (with the map layers) is present. */
+export function SiteMap({ geo, result, height = 560, initialLayers, showControls = true }: { geo: SiteGeo; result: Result; height?: number; initialLayers?: Partial<Record<LayerKey, boolean>>; showControls?: boolean }) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map | null>(null);
   const groups = useRef<Partial<Record<LayerKey, L.LayerGroup>>>({});
@@ -47,8 +48,8 @@ export function SiteMap({ result, height = 560, initialLayers, showControls = tr
   const [base, setBase] = useState<keyof typeof BASEMAPS>('aerial');
   const [mapId, setMapId] = useState(0);
   const [on, setOn] = useState<Record<LayerKey, boolean>>({ layout: true, flood: false, zoning: false, ass: false, labels: true, ...initialLayers });
-  const frame = site.layout.localFrame;
-  const lotBounds = useMemo(() => L.latLngBounds(site.lot[0].map(ll)), []);
+  const frame = geo.layout.localFrame;
+  const lotBounds = useMemo(() => L.latLngBounds(geo.lot[0].map(ll)), [geo]);
 
   useEffect(() => {
     if (!el.current) return;
@@ -65,9 +66,9 @@ export function SiteMap({ result, height = 560, initialLayers, showControls = tr
     const syncLabels = () => m.getContainer().classList.toggle('labels-hidden', m.getZoom() < 17.25);
     m.on('zoomend', syncLabels);
     syncLabels();
-    L.polygon(site.lot.map((r) => r.map(ll)), { color: '#fde047', weight: 3, fill: false, dashArray: '6 4' }).addTo(m).bindTooltip(`${site.lotPlan} · ${site.areaHa.toFixed(2)} ha`);
-    const airport = site.airport.lonLat;
-    L.circleMarker(ll(airport), { radius: 6, color: '#111827', fillColor: '#f8fafc', fillOpacity: 1, weight: 2 }).addTo(m).bindTooltip(`${site.airport.name}, ~2.3 km south`);
+    L.polygon(geo.lot.map((r) => r.map(ll)), { color: '#fde047', weight: 3, fill: false, dashArray: '6 4' }).addTo(m).bindTooltip(`${geo.lotPlan} · ${geo.areaHa.toFixed(2)} ha`);
+    const airport = geo.airport.lonLat;
+    L.circleMarker(ll(airport), { radius: 6, color: '#111827', fillColor: '#f8fafc', fillOpacity: 1, weight: 2 }).addTo(m).bindTooltip(geo.airport.name);
     m.on('click', () => m.scrollWheelZoom.enable());
     baseLayer.current = null;
     setMapId((n) => n + 1);
@@ -88,16 +89,16 @@ export function SiteMap({ result, height = 560, initialLayers, showControls = tr
     const m = map.current;
     if (!m) return;
     const zoning = L.layerGroup();
-    for (const [code, z] of Object.entries(site.zones)) {
+    for (const [code, z] of Object.entries(geo.zones)) {
       for (const poly of z.rings) L.polygon(poly.map((r) => r.map(ll)), { color: code === 'RU1' ? '#16a34a' : '#ea580c', weight: 2, fillOpacity: 0.22 })
         .bindTooltip(`${code} ${z.name} · ${z.areaHa.toFixed(2)} ha · min lot ${z.minLotSizeHa} ha`).addTo(zoning);
     }
     const ass = L.layerGroup();
     const assColor: Record<string, string> = { 'Class 2a': '#b91c1c', 'Class 2b': '#f97316', 'Class 5': '#facc15' };
-    for (const a of site.acidSulfate) for (const poly of a.rings) L.polygon(poly.map((r) => r.map(ll)), { color: assColor[a.cls] ?? '#a855f7', weight: 1, fillOpacity: 0.3 }).bindTooltip(`Acid sulfate soils ${a.cls} · ${a.areaHa.toFixed(2)} ha`).addTo(ass);
+    for (const a of geo.acidSulfate) for (const poly of a.rings) L.polygon(poly.map((r) => r.map(ll)), { color: assColor[a.cls] ?? '#a855f7', weight: 1, fillOpacity: 0.3 }).bindTooltip(`Acid sulfate soils ${a.cls} · ${a.areaHa.toFixed(2)} ha`).addTo(ass);
     const flood = L.layerGroup();
     const half = 5; // 10 m grid
-    for (const [lon, lat, z] of site.elevation.grid) {
+    for (const [lon, lat, z] of geo.elevation.grid) {
       const cls = FLOOD_CLASSES.find((c) => z < c.max) ?? FLOOD_CLASSES[FLOOD_CLASSES.length - 1];
       const c = toLocal(frame, [lon, lat]);
       const sw = toLonLat(frame, [c[0] - half, c[1] - half]), ne = toLonLat(frame, [c[0] + half, c[1] + half]);
@@ -114,7 +115,7 @@ export function SiteMap({ result, height = 560, initialLayers, showControls = tr
     const s = result.scenario;
     const g = L.layerGroup();
     const labels = L.layerGroup();
-    const lay = site.layout;
+    const lay = geo.layout;
     // Retained paddock trees & dam
     if (s.pv.keepTrees) L.polygon(lay.trees.map((r) => r.map(ll)), { color: '#166534', weight: 1, fillColor: '#15803d', fillOpacity: 0.35, dashArray: '3 3' }).bindTooltip('Retained paddock trees (shade, koala habitat)').addTo(g);
     L.circle(ll(lay.dam.centre), { radius: lay.dam.radiusM, color: '#0369a1', fillColor: '#38bdf8', fillOpacity: 0.6, weight: 1 }).bindTooltip('Farm dam').addTo(g);

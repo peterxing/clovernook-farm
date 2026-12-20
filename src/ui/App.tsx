@@ -1,7 +1,7 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
 import type { Scenario } from '../engine/types';
 import { evaluate } from '../engine/model';
-import { getContext, site } from './data';
+import { getContext, site, siteGeo } from './data';
 import { AppCtx } from './state';
 import { PRESETS, encodeScenario, scenarioFromHash, tabFromHash } from './presets';
 import { aud, kwp, pct } from './format';
@@ -105,7 +105,7 @@ export function App() {
           </div>
           <div>
             <h1>Clovernook Farm</h1>
-            <p>{site.address} · {site.lotPlan} · {site.areaHa.toFixed(1)} ha</p>
+            <p>{siteGeo ? `${siteGeo.address} · ${siteGeo.lotPlan}` : 'Manning River floodplain, NSW'} · {site.areaHa.toFixed(1)} ha</p>
           </div>
         </div>
         <div className="topbar-actions">

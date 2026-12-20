@@ -166,7 +166,7 @@ export function pvProfile(cfg: PvProfileConfig, sun: SunGeometry, climate: Clima
 }
 
 /**
- * Design flood levels at the nearest reporting location (D, Dumaresq Island / Cundletown) from Table 4-2 of the
+ * Design flood levels at the nearest reporting location from Table 4-2 of the
  * Manning River Floodplain Risk Management Study and Plan (BMT for MidCoast Council, 2020): [m AHD, AEP].
  * The PMF has no defined probability; 1e-5 is used for interpolation only.
  */

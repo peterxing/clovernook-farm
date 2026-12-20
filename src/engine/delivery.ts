@@ -4,11 +4,12 @@ import planJson from '../data/delivery-plan.json';
 
 /**
  * The delivery plan: the steps that take a plan from paper to income (approvals, the grid connection, procurement,
- * commitments and customer sign-ups). Steps live in src/data/delivery-plan.json, which the daily research keeps
- * current; this module filters them to the selected plan, fills in its quantities and schedules them.
+ * commitments and customer sign-ups) and keep it running through outages (resilience). Steps live in
+ * src/data/delivery-plan.json, which the daily research keeps current; this module filters them to the selected plan,
+ * fills in its quantities and schedules them.
  */
 
-export type Stream = 'commitments' | 'approvals' | 'grid' | 'customers' | 'procurement' | 'build';
+export type Stream = 'commitments' | 'approvals' | 'grid' | 'customers' | 'procurement' | 'build' | 'resilience';
 export type StepStatus = 'todo' | 'active' | 'done' | 'blocked';
 export type Need =
   | 'land' | 'compute' | 'cabins' | 'newHomes' | 'homesteadLease' | 'greenhouse' | 'poultry' | 'livestock' | 'hives'
@@ -21,6 +22,7 @@ export const STREAMS: { id: Stream; label: string; color: string }[] = [
   { id: 'customers', label: 'Customers', color: '#db2777' },
   { id: 'procurement', label: 'Procurement', color: '#d97706' },
   { id: 'build', label: 'Build & open', color: '#65a30d' },
+  { id: 'resilience', label: 'Resilience', color: '#b91c1c' },
 ];
 export const NEEDS: Need[] = ['land', 'compute', 'cabins', 'newHomes', 'homesteadLease', 'greenhouse', 'poultry', 'livestock', 'hives', 'robots', 'export', 'gridSmall', 'gridLarge', 'lgc', 'midScale'];
 const STATUSES: StepStatus[] = ['todo', 'active', 'done', 'blocked'];
@@ -175,7 +177,9 @@ export const audShort = (v: number) =>
 const power = (kw: number, unit = 'W') => (kw >= 1000 ? `${(kw / 1000).toFixed(kw >= 10000 ? 0 : 1).replace(/\.0$/, '')} M${unit}` : `${int(kw)} k${unit}`);
 const PV_TYPE = { fixed: 'elevated fixed-tilt', tracker: 'single-axis tracker', vertical: 'vertical bifacial' } as const;
 const STOCK = { sheep: 'sheep', cattle: 'cattle', poultry: 'free-range hens', hay: 'hay', none: '' } as const;
-const CAPEX_KEYS = ['pv', 'pvRaise', 'bess', 'grid', 'servers', 'dc', 'fibre', 'pad', 'fence', 'mound', 'greenhouse', 'hives', 'poultry', 'homes', 'robots', 'dev', 'contingency', 'land'];
+const CAPEX_KEYS = ['pv', 'pvRaise', 'bess', 'grid', 'servers', 'dc', 'fibre', 'pad', 'fence', 'mound', 'greenhouse', 'hives', 'poultry', 'homes', 'robots', 'resIsland', 'resCyber', 'resComms', 'resWater', 'resStores', 'resSpares', 'resSecurity', 'dev', 'contingency', 'land'];
+const FEED_KG_PER_HEN_DAY = 0.115;
+const FEED_STORE_DAYS = 45;
 
 const list = (items: string[]) => (items.length <= 1 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`);
 
@@ -239,6 +243,11 @@ export function planVars(s: Scenario, r: Result): Record<string, string> {
     startYear: String(n.startYear),
     summary: list(elements),
     stock: list(stock) || 'the stock',
+    islandServers: r.island ? int(r.island.serversCarried) : 'some',
+    islandDays: r.island ? r.island.batteryDays.toFixed(0) : 'several',
+    feedKgDay: `${near(n.hens * FEED_KG_PER_HEN_DAY, 10)} kg`,
+    feedTonnes: near((n.hens * FEED_KG_PER_HEN_DAY * FEED_STORE_DAYS) / 1000, 1),
+    resilienceCapex: audShort(r.capex.filter((l) => l.group === 'Resilience').reduce((a, l) => a + l.amount, 0)),
   };
   for (const k of CAPEX_KEYS) vars[`capex.${k}`] = 'A$0';
   for (const l of r.capex) vars[`capex.${l.key}`] = audShort(l.amount);

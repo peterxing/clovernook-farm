@@ -139,7 +139,7 @@ export interface Scenario {
     tenantEnergyPricePerKwh: number; // embedded-network sale to tenants
   };
   site: {
-    floodOffsetM: number; // site flood levels relative to the Dumaresq Island reporting location
+    floodOffsetM: number; // site flood levels relative to the nearest published reporting location
     dfeM: number; // defined flood event: 2100 planning-horizon 1% AEP at the reporting location, m AHD
     freeboardM: number;
     groundLevelM: number; // typical paddock level, m AHD
@@ -167,6 +167,17 @@ export interface Scenario {
     readinessShiftYears: number; // + = slower progress than the forecast
     dataRevenuePerHour: number; // optional: A$ per robot-hour for selling task demonstration data
     tasks: Record<RobotTask, RobotTaskDef>;
+  };
+  resilience: {
+    islandCapex: number; // grid-forming battery inverter premium, islanding switchgear and microgrid controller
+    cyberCapex: number; // segmented control networks, firewalls, hardware security keys, offline backups, device checks
+    commsCapex: number; // backup satellite and radio links and an offline knowledge server
+    waterCapex: number; // tanks above flood level, treatment and a firefighting supply
+    storesCapex: number; // staples, seed, vet and farm stores
+    feedSiloCapex: number; // raised silo for 30-60 days of layer feed (only with hens)
+    sparesCapex: number; // critical spares and a backup generator with fuel
+    securityCapex: number; // fenced equipment compound, cameras, monitored alarm and lighting
+    opexPerYr: number; // satellite services, monitoring, drills and upkeep
   };
   finance: {
     years: number;
@@ -279,7 +290,7 @@ export interface EnergyTotals {
 export interface CapexLine {
   key: string;
   label: string;
-  group: 'Solar' | 'Battery' | 'Grid' | 'Compute' | 'Agriculture' | 'Homes' | 'Robots' | 'Site' | 'Land';
+  group: 'Solar' | 'Battery' | 'Grid' | 'Compute' | 'Agriculture' | 'Homes' | 'Robots' | 'Resilience' | 'Site' | 'Land';
   amount: number;
 }
 
@@ -346,6 +357,15 @@ export interface RobotResult {
   steadySavings: number; // savings in the first year all tasks are near maturity (or the last year)
 }
 
+/** Running with no grid at all on the typical weather year: what the solar and battery alone can carry. */
+export interface IslandResult {
+  essentialKw: number; // average load other than the GPUs (homes, farm, greenhouse)
+  essentialSecure: boolean; // the essential load never goes short
+  serversCarried: number; // servers that can keep running all year alongside it with no shortfall
+  shortfallAllPct: number; // share of demand unserved if every server keeps running
+  batteryDays: number; // days a full battery carries the essential load with no sun
+}
+
 export interface Result {
   scenario: Scenario;
   layout: Layout;
@@ -354,6 +374,7 @@ export interface Result {
   itKw: number;
   energy: EnergyTotals;
   series: HourlySeries | null;
+  island: IslandResult | null; // computed with the hourly series
   ag: AgResult;
   homes: HomesResult;
   robots: RobotResult;

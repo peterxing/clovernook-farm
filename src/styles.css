@@ -92,6 +92,7 @@ button { font: inherit; }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; flex: none; }
 .hero-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
 .hero-map { border-radius: 12px; overflow: hidden; min-height: 430px; }
+.hero.no-map { grid-template-columns: 1fr; }
 
 .btn { border: 1px solid #d1d5db; background: #fff; color: var(--ink); padding: 8px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; font-size: 14px; }
 .btn:hover { background: #f3f4f6; }

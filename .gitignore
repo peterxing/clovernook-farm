@@ -7,3 +7,7 @@ coverage/
 .DS_Store
 Thumbs.db
 scripts/.cache/
+# The site's location and map layers stay on the owner's machine (see scripts/build-data.mjs).
+scripts/site.local.json
+scripts/private-terms.txt
+src/data/site.private.json

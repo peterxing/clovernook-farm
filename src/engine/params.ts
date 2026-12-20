@@ -1,6 +1,6 @@
 import type { Scenario } from './types';
 
-export type ParamGroup = 'Solar' | 'Battery' | 'Grid & market' | 'Compute' | 'Agriculture' | 'Homes' | 'Robots' | 'Site & flood' | 'Finance';
+export type ParamGroup = 'Solar' | 'Battery' | 'Grid & market' | 'Compute' | 'Agriculture' | 'Homes' | 'Robots' | 'Resilience' | 'Site & flood' | 'Finance';
 
 export interface Source {
   title: string;
@@ -39,7 +39,10 @@ const S = {
   rent: { title: 'HtAG Analytics, Taree 2430: vacancy 1.32%, rents +4.7% year on year', url: 'https://www.htag.com.au/nsw/nsw328-mid-coast-council/taree-nsw-2430/', date: 'Oct 2026' },
   frms: { title: 'Manning River Floodplain Risk Management Study and Plan (BMT for MidCoast Council, 2020), Tables 4-2 and 4-3', url: 'https://data.nsw.gov.au/data/dataset/fdp-reports-manning-river-frms-p', date: 'Sep 2020' },
   lidar: { title: 'NSW Spatial Services 5 m LiDAR DEM (NSW_5M_Elevation)', url: 'https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_5M_Elevation/ImageServer', date: '2026' },
-  listing: { title: 'Homely/Ray White listing for 18 Clovernook Drive (32 acres, 4-bed home); ~A$1.25M guide', url: 'https://www.homely.com.au/homes/18-clovernook-drive-cundletown-nsw-2430/11759719', date: '2026' },
+  aemoGfm: { title: 'AEMO: Voluntary Specification for Grid-forming Inverters', url: 'https://aemo.com.au/-/media/files/initiatives/primary-frequency-response/2023/gfm-voluntary-spec.pdf', date: 'May 2023' },
+  acscOt: { title: 'Australian Signals Directorate: Principles of operational technology cyber security', url: 'https://www.cyber.gov.au/publication/principles-of-operational-technology-cyber-security', date: '2024' },
+  nswRainwater: { title: 'NSW Health: managing rainwater tanks for safe drinking water', url: 'https://www.health.nsw.gov.au/environment/water/Pages/rainwater.aspx', date: 'Sep 2026' },
+  farmSecurity: { title: 'NSW Police Force: Farm Security Assessment (Rural Crime Prevention Team)', url: 'https://www.police.nsw.gov.au/__data/assets/pdf_file/0007/9844/Farm_Security_Assessment.pdf', date: '2023' },
 };
 
 export const PARAMS: ParamMeta[] = [
@@ -118,9 +121,19 @@ export const PARAMS: ParamMeta[] = [
   { path: 'robots.maintenancePctYr', label: 'Robot maintenance', unit: '% of price/yr', group: 'Robots', min: 0, max: 30, step: 0.5 },
   { path: 'robots.softwarePerYr', label: 'Robot software & autonomy subscription', unit: 'A$/robot/yr', group: 'Robots', min: 0, max: 30000, step: 100 },
   { path: 'robots.dataRevenuePerHour', label: 'Sale of task-demonstration data', unit: 'A$/robot-hour', group: 'Robots', min: 0, max: 100, step: 0.5, note: 'Optional: robot labs buy real-world farm and hospitality task data. Off by default.' },
+  // Resilience (planning allowances, Dec 2026; replace with quotes)
+  { path: 'resilience.islandCapex', label: 'Island-ready controls', unit: 'A$', group: 'Resilience', min: 0, max: 1000000, step: 5000, low: 0.7, high: 1.6, relative: true, source: S.aemoGfm, note: 'Premium for a grid-forming battery inverter, an islanding switch and a microgrid controller so the site runs when the grid is down. Allowance; replace with quotes.' },
+  { path: 'resilience.cyberCapex', label: 'Control-network security', unit: 'A$', group: 'Resilience', min: 0, max: 500000, step: 5000, low: 0.7, high: 1.6, relative: true, source: S.acscOt, note: 'Separate networks for plant controls, GPUs, homes and guests, firewalls, hardware security keys, offline backups and an independent check of inverters and batteries for undocumented radios. Allowance.' },
+  { path: 'resilience.commsCapex', label: 'Backup comms & offline knowledge server', unit: 'A$', group: 'Resilience', min: 0, max: 200000, step: 1000, low: 0.7, high: 1.6, relative: true, note: 'Two satellite services, UHF radios, a satellite messenger, a LoRa mesh with neighbours, and a local server with offline reference material and open-weight AI models. Allowance.' },
+  { path: 'resilience.waterCapex', label: 'Water storage, treatment & firefighting supply', unit: 'A$', group: 'Resilience', min: 0, max: 400000, step: 5000, low: 0.7, high: 1.6, relative: true, source: S.nswRainwater, note: 'About 150 kL of tanks anchored above flood level (roughly a month for 20 people and stock), filtration and UV, plus a dedicated firefighting tank and pump. Allowance.' },
+  { path: 'resilience.storesCapex', label: 'Staples, seed & vet stores', unit: 'A$', group: 'Resilience', min: 0, max: 200000, step: 1000, low: 0.7, high: 1.6, relative: true, note: 'A year of staples for residents and a working stock of seed, vet and farm supplies. Allowance.' },
+  { path: 'resilience.feedSiloCapex', label: 'Raised feed silo (with hens)', unit: 'A$', group: 'Resilience', min: 0, max: 200000, step: 1000, low: 0.7, high: 1.6, relative: true, note: '30-60 days of layer feed above flood level; the flock eats roughly 115 g a bird a day. Allowance.' },
+  { path: 'resilience.sparesCapex', label: 'Critical spares & backup generator', unit: 'A$', group: 'Resilience', min: 0, max: 1000000, step: 5000, low: 0.7, high: 1.6, relative: true, note: 'Inverter and battery modules, controller and network spares, and a small generator with a month of fuel. Allowance.' },
+  { path: 'resilience.securityCapex', label: 'Equipment compound security', unit: 'A$', group: 'Resilience', min: 0, max: 1000000, step: 5000, low: 0.7, high: 1.6, relative: true, source: S.farmSecurity, note: 'Fenced compound around the platform, tanks and stores, thermal cameras, a monitored alarm and lighting. Allowance.' },
+  { path: 'resilience.opexPerYr', label: 'Resilience upkeep', unit: 'A$/yr', group: 'Resilience', min: 0, max: 200000, step: 1000, low: 0.7, high: 1.6, relative: true, note: 'Satellite services, alarm monitoring, drills and rotating stores and fuel. Allowance.' },
   // Site & flood
-  { path: 'site.dfeM', label: 'Defined flood event (2100 1% AEP)', unit: 'm AHD', group: 'Site & flood', min: 2, max: 8, step: 0.1, source: S.frms, note: 'Present-day 1% AEP 4.1 m; +10% flow with 2100 sea level rise 4.6 m (Dumaresq Island/Cundletown reporting point).' },
-  { path: 'site.floodOffsetM', label: 'Site flood levels vs Cundletown reporting point', unit: 'm', group: 'Site & flood', min: -2, max: 2, step: 0.05, low: -0.3, high: 0.4, note: 'Confirm with MidCoast Council flood mapping for Lot 43 DP825601.' },
+  { path: 'site.dfeM', label: 'Defined flood event (2100 1% AEP)', unit: 'm AHD', group: 'Site & flood', min: 2, max: 8, step: 0.1, source: S.frms, note: 'Present-day 1% AEP 4.1 m; +10% flow with 2100 sea level rise 4.6 m (nearest reporting point).' },
+  { path: 'site.floodOffsetM', label: 'Site flood levels vs the nearest reporting point', unit: 'm', group: 'Site & flood', min: -2, max: 2, step: 0.05, low: -0.3, high: 0.4, note: 'Confirm with MidCoast Council flood mapping for the lot.' },
   { path: 'site.freeboardM', label: 'Freeboard', unit: 'm', group: 'Site & flood', min: 0, max: 1.5, step: 0.05, source: S.frms },
   { path: 'site.groundLevelM', label: 'Paddock ground level', unit: 'm AHD', group: 'Site & flood', min: 0, max: 6, step: 0.05, source: S.lidar, note: 'LiDAR median 1.42 m AHD; 90% of the lot is below 1.8 m.' },
   { path: 'site.floodDamagePct', label: 'Damage per inundation (share of exposed value)', unit: '%', group: 'Site & flood', min: 0, max: 100, step: 1 },
@@ -129,7 +142,7 @@ export const PARAMS: ParamMeta[] = [
   // Finance
   { path: 'finance.discountRatePct', label: 'Discount rate (nominal)', unit: '%', group: 'Finance', min: 0, max: 25, step: 0.25, low: 6, high: 11 },
   { path: 'finance.inflationPct', label: 'Inflation', unit: '%/yr', group: 'Finance', min: 0, max: 10, step: 0.1 },
-  { path: 'finance.landPrice', label: 'Land purchase price', unit: 'A$', group: 'Finance', min: 0, max: 5000000, step: 10000, low: 1100000, high: 1300000, source: S.listing },
+  { path: 'finance.landPrice', label: 'Land purchase price', unit: 'A$', group: 'Finance', min: 0, max: 5000000, step: 10000, low: 1100000, high: 1300000, note: 'The lot\'s 2026 asking-price guide was about A$1.25M.' },
   { path: 'finance.landGrowthPctYr', label: 'Land value growth', unit: '%/yr', group: 'Finance', min: -2, max: 12, step: 0.1 },
   { path: 'finance.developmentFixed', label: 'Approvals & specialist studies', unit: 'A$', group: 'Finance', min: 0, max: 3000000, step: 10000, low: 250000, high: 600000 },
   { path: 'finance.contingencyPct', label: 'Contingency', unit: '%', group: 'Finance', min: 0, max: 40, step: 1 },

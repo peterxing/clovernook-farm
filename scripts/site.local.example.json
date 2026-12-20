@@ -1,0 +1,19 @@
+{
+  "address": "1 Example Road, Example NSW 2000",
+  "addressPoint": [151.2, -33.9],
+  "weatherPoint": { "lat": -33.9, "lon": 151.2 },
+  "airport": { "name": "Nearest aerodrome", "lonLat": [151.2, -33.92] },
+  "layout": {
+    "northLine": [[0, 400], [400, 400]],
+    "southLine": [[0, 120], [80, 160], [260, 100], [400, 80]],
+    "dam": { "centre": [40, 250], "radiusM": 15 },
+    "trees": [[170, 200], [210, 190], [250, 210], [260, 260], [230, 290], [190, 290], [160, 250], [170, 200]],
+    "house": [170, 40],
+    "pad": [220, 130],
+    "refugeMound": { "centre": [70, 200], "angleDeg": 25 },
+    "greenhouse": [165, 160],
+    "grannyFlat": [205, 65],
+    "cabins": [[285, 110], [305, 108], [325, 106]],
+    "accessTrack": [[160, 30], [200, 90], [300, 100]]
+  }
+}

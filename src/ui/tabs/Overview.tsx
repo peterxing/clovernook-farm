@@ -4,7 +4,7 @@ import { Card, Grid, Kpi, Note } from '../components';
 import { SiteMap } from '../SiteMap';
 import { EChart, PALETTE } from '../EChart';
 import { contributions } from '../../engine/risk';
-import { getContext, site } from '../data';
+import { getContext, site, siteGeo } from '../data';
 import { aud, kwp, monthYear, mwh, num, pct, PV_LABEL, USE_LABEL, years } from '../format';
 import { fpl } from '../../engine/model';
 import { DELIVERY_PLAN, schedulePlan } from '../../engine/delivery';
@@ -61,7 +61,7 @@ export function Overview() {
 
   return (
     <div className="stack">
-      <div className="hero">
+      <div className={`hero${siteGeo ? '' : ' no-map'}`}>
         <div className="hero-text">
           <p className="eyebrow">Integrated land-use plan · {site.areaHa.toFixed(1)} ha · Manning River floodplain</p>
           <h2>One paddock, five harvests: sun, compute, food, heat and homes.</h2>
@@ -83,9 +83,11 @@ export function Overview() {
             <button type="button" className="btn" onClick={() => go('site')}>Explore the site</button>
           </div>
         </div>
-        <div className="hero-map">
-          <SiteMap result={r} height={430} showControls={false} />
-        </div>
+        {siteGeo && (
+          <div className="hero-map">
+            <SiteMap geo={siteGeo} result={r} height={430} showControls={false} />
+          </div>
+        )}
       </div>
 
       <Grid cols={4}>
@@ -116,10 +118,10 @@ export function Overview() {
       <Grid cols={2}>
         <Card title="Site realities that shape the design">
           <ul className="facts">
-            <li><b>Floodplain.</b> LiDAR puts 90% of the lot below {site.elevation.p90M.toFixed(1)} m AHD; the 20% AEP flood at Cundletown reaches 2.0 m and the 1% AEP 4.1 m. Everything valuable sits at or above {fpl(s).toFixed(1)} m AHD. <button type="button" className="link" onClick={() => go('risk')}>Flood exposure</button></li>
+            <li><b>Floodplain.</b> LiDAR puts 90% of the lot below {site.elevation.p90M.toFixed(1)} m AHD; at the nearest flood reporting point the 20% AEP flood reaches 2.0 m and the 1% AEP 4.1 m. Everything valuable sits at or above {fpl(s).toFixed(1)} m AHD. <button type="button" className="link" onClick={() => go('risk')}>Flood exposure</button></li>
             <li><b>Zoning.</b> {site.planning.zoning.RU1?.pct}% RU1 Primary Production, {site.planning.zoning.R5?.pct}% R5 Large Lot Residential (house block). <button type="button" className="link" onClick={() => go('approvals')}>Approvals pathway</button></li>
             <li><b>Acid sulfate soils</b> class 2a/2b over 95% of the lot: piles and trenches need an ASS management plan.</li>
-            <li><b>Bush fire prone</b> grassland (category 3) and <b>2.3 km from Taree Airport</b>: needs asset protection zones and a glint and glare study.</li>
+            <li><b>Bush fire prone</b> grassland (category 3) and <b>under an airport's obstacle surface</b>: needs asset protection zones and a glint and glare study.</li>
             {delivery.byId.energise && <li><b>Delivery.</b> The grid connection sets the pace: at today's lead times the site is energised in {monthYear(delivery.byId.energise.endDate)} and fully operating by {monthYear(delivery.endDate)}. <button type="button" className="link" onClick={() => go('delivery')}>Delivery plan</button></li>}
           </ul>
         </Card>

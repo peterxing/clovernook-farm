@@ -61,6 +61,7 @@ export function RiskTab() {
   }, [mc]);
 
   const level = fpl(scenario);
+  const resilience = r.capex.filter((l) => l.group === 'Resilience');
   return (
     <div className="stack">
       <div className="btn-row">
@@ -84,7 +85,7 @@ export function RiskTab() {
           <p className="small muted">Ranges are set on the Assumptions tab. GPU rental price and its yearly decline usually dominate, so test the plan against GPU prices you could actually contract.</p>
         </Card>
       </Grid>
-      <Card title="Flood exposure" subtitle={`Design flood levels at Cundletown (Manning River FRMS&P 2020): ${FLOOD_CURVE.slice(0, 7).map(([l, a]) => `${a * 100}% AEP ${l} m`).join(' · ')} · PMF 7.3 m AHD. Flood planning level ${level.toFixed(1)} m AHD.`}>
+      <Card title="Flood exposure" subtitle={`Design flood levels at the nearest reporting point (Manning River FRMS&P 2020): ${FLOOD_CURVE.slice(0, 7).map(([l, a]) => `${a * 100}% AEP ${l} m`).join(' · ')} · PMF 7.3 m AHD. Flood planning level ${level.toFixed(1)} m AHD.`}>
         <table className="table">
           <thead><tr><th>Asset</th><th className="num">Critical level</th><th className="num">Chance per year</th><th className="num">Exposed value</th><th className="num">Expected loss / yr</th><th>Status</th></tr></thead>
           <tbody>
@@ -100,7 +101,25 @@ export function RiskTab() {
             ))}
           </tbody>
         </table>
-        <Note tone="warn">Site flood levels are taken from the nearest published reporting location and assume the lot behaves like the surrounding Cundletown floodplain. Get a flood certificate from MidCoast Council and a site flood study before committing; any fill must not reduce floodplain storage.</Note>
+        <Note tone="warn">Site flood levels are taken from the nearest published reporting location and assume the lot behaves like the surrounding floodplain. Get a flood certificate from MidCoast Council and a site flood study before committing; any fill must not reduce floodplain storage.</Note>
+      </Card>
+      <Card title="Resilience: running as an island" subtitle="What the solar and battery alone carry with the grid down for the whole typical weather year, and what the resilience measures cost. The Delivery plan's resilience workstream sets out when each one is built.">
+        {r.island ? (
+          <Grid cols={4}>
+            <Kpi label="Essential load" value={`${num(r.island.essentialKw, 1)} kW`} sub={r.island.essentialSecure ? 'homes, farm and greenhouse: supplied every hour' : 'homes, farm and greenhouse: short in some hours'} tone={r.island.essentialSecure ? 'good' : 'bad'} />
+            {scenario.compute.servers > 0 && <Kpi label="GPU servers kept running" value={`${r.island.serversCarried} of ${scenario.compute.servers}`} sub="alongside the essentials, all year, no shortfall" tone="gpu" />}
+            {scenario.compute.servers > 0 && <Kpi label="If every server keeps running" value={pct(r.island.shortfallAllPct / 100, 1)} sub="of demand goes unserved, so the rest shut down first" tone={r.island.shortfallAllPct > 0 ? 'warn' : 'good'} />}
+            <Kpi label="Battery alone" value={`${num(r.island.batteryDays, 1)} days`} sub="of essential load with no sun" tone="battery" />
+          </Grid>
+        ) : <p className="muted">Calculating…</p>}
+        <table className="table compact">
+          <thead><tr><th>Measure</th><th className="num">Capital cost</th></tr></thead>
+          <tbody>
+            {resilience.map((l) => <tr key={l.key}><td>{l.label}</td><td className="num">{aud(l.amount)}</td></tr>)}
+            <tr><td><b>Total</b>, plus {aud(scenario.resilience.opexPerYr)} a year for satellite services, monitoring, drills and upkeep</td><td className="num"><b>{aud(resilience.reduce((a, l) => a + l.amount, 0))}</b></td></tr>
+          </tbody>
+        </table>
+        <p className="small muted">Costs are planning allowances (Assumptions tab, Resilience) to replace with quotes. Island mode assumes a grid-forming inverter and an islanding switch agreed with Essential Energy.</p>
       </Card>
       <Card title="Other key risks">
         <table className="table">
@@ -109,10 +128,12 @@ export function RiskTab() {
             <tr><td>GPU market</td><td>Rental prices can fall fast once supply catches up; small buyers may wait for Blackwell allocation.</td><td>Sign reserved contracts before buying; start with fewer servers; choose GPUs with broad demand (inference).</td></tr>
             <tr><td>Grid connection</td><td>Rural 11 kV feeders have limited hosting capacity; studies take 6-18 months.</td><td>Lodge an Essential Energy connection enquiry early; size the battery to firm the load if import capacity is capped.</td></tr>
             <tr><td>Planning</td><td>A data centre on RU1 floodplain land is novel; cabins add people to a flood-prone area.</td><td>Pre-DA meeting with MidCoast Council; frame compute as ancillary to the energy facility; flood emergency response plan.</td></tr>
-            <tr><td>Aviation glare</td><td>2.3 km north of Taree Airport.</td><td>Glint and glare assessment; anti-reflective modules; trackers stow away from approach paths.</td></tr>
+            <tr><td>Aviation glare</td><td>The site sits under an airport's obstacle limitation surface.</td><td>Glint and glare assessment; anti-reflective modules; trackers stow away from approach paths.</td></tr>
             <tr><td>Acid sulfate soils</td><td>Class 2a/2b soils under almost the whole paddock.</td><td>Driven or screw piles, minimal trenching, ASS management plan, no new drainage.</td></tr>
             <tr><td>Bush fire</td><td>Mapped grassland (category 3) around batteries and GPUs.</td><td>Asset protection zones, grazed or mown fuel, fire-safety separation for battery containers and early consultation with Fire and Rescue NSW.</td></tr>
             <tr><td>Noise</td><td>GPU cooling fans near the homestead and neighbours.</td><td>Liquid cooling with low-speed dry coolers, acoustic screens, platform 100 m+ from dwellings.</td></tr>
+            <tr><td>Cyber attacks</td><td>AI-assisted attacks have hit Australian firms since November 2026; inverters, batteries and robots are network devices, and some have shipped with undocumented radios or remote-takeover flaws.</td><td>Separate networks, no inbound access to plant controls, supplier access off by default, hardware keys, offline backups and manual operation (Delivery plan, resilience).</td></tr>
+            <tr><td>Civil disruption</td><td>Longer outages of power, payments, fuel and telecoms if job losses from AI turn into unrest; data centres already draw protests overseas.</td><td>Island mode, water and stores, a resident manager, a low profile and a visible community role during outages.</td></tr>
           </tbody>
         </table>
       </Card>

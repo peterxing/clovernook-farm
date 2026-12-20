@@ -36,11 +36,11 @@ export function ApprovalsTab() {
     ['Flood impact & risk assessment', `Confirm site design flood levels with MidCoast Council; show modules, platform and floors at or above ${level.toFixed(1)} m AHD; no net loss of floodplain storage; flood emergency response plan for residents and guests.`],
     ['Acid sulfate soils management plan', `Class 2a/2b over ~95% of the lot (Greater Taree LEP 2010 acid sulfate soils map): piling, trenching and the refuge mound need a preliminary ASS investigation.`],
     ['Bush fire assessment (PBP 2019)', 'Category 3 grassland: asset protection zones around the array, platform and dwellings; access for fire tankers.'],
-    ['Glint & glare', `${site.airport.name} is about 2.3 km south; airport obstacle surface ${site.planning.obstacleLimitationSurfaceM} m.`],
+    ['Glint & glare', `The site sits under an airport obstacle limitation surface (${site.planning.obstacleLimitationSurfaceM} m).`],
     ['Biodiversity & koala', 'Koala Management Area: retain paddock trees, check clearing against the Biodiversity Offsets Scheme thresholds.'],
     ['Acoustic assessment', 'GPU cooling and inverter noise at the homestead, cabins and neighbours, day and night.'],
     ['Grid connection', 'Essential Energy preliminary enquiry, then the connection application and network studies for import and export on the local 11 kV feeder (Chapter 5A under 5 MW, 2-3 years end to end).'],
-    ['Traffic & access', 'Construction traffic on Clovernook Drive; all-weather access to the platform; flood evacuation route.'],
+    ['Traffic & access', 'Construction traffic on the local access road; all-weather access to the platform; flood evacuation route.'],
     ['Visual & landscape', 'Screen planting along boundaries; the Coastal Environment Area applies to part of the land.'],
   ];
   return (
