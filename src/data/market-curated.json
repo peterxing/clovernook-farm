@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-20",
-  "note": "Agility's entry now carries its CFO's 16 Dec price of about US$100,000 a year to rent Digit as a service, and Atlas's entry adds Boston Dynamics' aim of a Hyundai deployment from 2028 after a trial that ran at half a car line's pace. GPU anchors, the US$48,000 humanoid price, the A$7.25 LGC fallback and the readiness curves are unchanged, as Bargo's H200 (US$3.35 spot, US$3.84 reserved) and B200 (US$5.22 spot, US$5.11 reserved) rents still sit around their anchors and no new deployment touched the farm's tasks.",
+  "updated": "2026-12-22",
+  "note": "No price inputs changed today: Buildtensor's December quotes for 12-month contracts (US$3.75-4.35 for an H200, US$5.80-6.80 for a B300) support the GPU anchors, Unitree's H2 prices held, and the robot list adds X-Humanoid's TianYi 3.0, unveiled on 19 Dec without a price. The recommended plan is worth less than on 20 Dec because Vast.ai's H200 asks fell about 8%; Ornn's traded H200, B200 and B300 rents are 11-15% lower than a month ago, a slide The Information links to new US limits on Chinese customers.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
       "serverUsd": 600000,
-      "reference": "~US$9/GPU-hr on-demand at neoclouds; limited availability",
+      "reference": "US$10.10 on demand at neoclouds, US$6.45 on marketplaces and spot (Compute Terminal, 21 Dec); 12-month contracts US$5.80-6.80 (Buildtensor, Dec)",
       "source": {
-        "title": "GPU.ai price index",
-        "url": "https://gpu.ai/gpu-price-index",
-        "date": "Oct 2026"
+        "title": "Mulligan Compute: 8-GPU HGX B300 servers listed at US$486k-644k",
+        "url": "https://mulligancompute.com/prices/hgx-b300-server-price/",
+        "date": "21 Dec 2026"
       },
       "vastAnchorP25": 9.939
     },
     "B200": {
       "anchorUsdPerHr": 5,
       "serverUsd": 450000,
-      "reference": "US$7.99 on-demand, US$7.79 reserved, US$4.23 spot (42 providers)",
+      "reference": "US$8.50 on-demand, US$5.11 reserved, US$5.01 spot (57 providers)",
       "source": {
         "title": "Bargo B200 tracker",
         "url": "https://www.bargo.ai/gpu/b200",
-        "date": "29 Oct 2026"
+        "date": "21 Dec 2026"
       },
       "vastAnchorP25": 8.75
     },
     "H200": {
       "anchorUsdPerHr": 3.8,
       "serverUsd": 370000,
-      "reference": "US$5.08-6.31 on-demand at independent clouds",
+      "reference": "US$4.59 on-demand, US$3.84 reserved, US$3.43 spot (Bargo, 63 providers, 21 Dec); 12-month contracts US$3.75-4.35 (Buildtensor, Dec)",
       "source": {
-        "title": "Mercatus: 8x H200 server ~US$370k",
-        "url": "https://www.mercatus-ai.com/blog/b200-server-price",
-        "date": "2026"
+        "title": "Mercatus: 8x H200 server ~US$370k (Dihuni lists one with 2 TB of memory at US$365k, 22 Dec 2026)",
+        "url": "https://www.mercatus-ai.com/blog/h200-server-price",
+        "date": "8 Jul 2026"
       },
       "vastAnchorP25": 3.736
     },
@@ -49,11 +49,11 @@
     "L40S": {
       "anchorUsdPerHr": 0.75,
       "serverUsd": 110000,
-      "reference": "On demand from US$0.85 (Seeweb) to US$1.94, median US$1.09 across 5 neoclouds; Vast.ai asks fell from about US$0.64 to US$0.47 (25th percentile) since late October",
+      "reference": "On demand from US$0.85 (Seeweb) to US$1.96, median US$1.09 across 5 neoclouds; Vast.ai asks fell from about US$0.64 to US$0.47 (25th percentile) since late October",
       "source": {
         "title": "MatMul: L40S price per hour (live)",
         "url": "https://matmul.cloud/gpus/l40s",
-        "date": "7 Nov 2026"
+        "date": "22 Dec 2026"
       },
       "vastAnchorP25": 0.467
     }
@@ -96,7 +96,7 @@
     "ntliAnchor": 1150,
     "elasticity": 1.5,
     "source": {
-      "title": "NSW DPIRD 2025 gross margins; ABARES weekly indicators (14 Oct 2026: EYCI 939c, trade lamb 1,150c/kg cwt)",
+      "title": "NSW DPIRD gross margins (2025 sheep and 2026 beef budgets); ABARES weekly indicators (14 Oct 2026: EYCI 939c, trade lamb 1,150c/kg cwt)",
       "url": "https://www.agriculture.gov.au/abares/data/weekly-commodity-price-update",
       "date": "14 Oct 2026"
     }
@@ -128,16 +128,16 @@
         "availability": "On sale",
         "class": "Compact entry humanoid (1.2 m)",
         "source": "https://shop.unitree.com/collections/humanoid-robot",
-        "date": "2026-10-25"
+        "date": "2026-12-22"
       },
       {
         "name": "Unitree G1",
         "maker": "Unitree",
         "priceUsd": 13500,
-        "availability": "On sale",
-        "class": "Research humanoid (1.3 m); EDU versions to ~US$21.5k+",
-        "source": "https://shop.unitree.com/collections/humanoid-robot",
-        "date": "2026-10-25"
+        "availability": "On sale; US dealers list the base model at US$21,500 and developer (EDU) versions at US$43,800 to US$67,800",
+        "class": "Research humanoid (1.3 m)",
+        "source": "https://www.wonderbyte.ai/guides/humanoid-robot-price/",
+        "date": "2026-12-10"
       },
       {
         "name": "1X NEO",
@@ -155,7 +155,7 @@
         "availability": "Listed at US$29,900, but Unitree's store says it isn't sold online and the listed price is not the actual price (quotes come from its sales team); the base version has no hands or developer access",
         "class": "Full-size humanoid (1.8 m)",
         "source": "https://shop.unitree.com/products/unitree-h2",
-        "date": "2026-12-19"
+        "date": "2026-12-22"
       },
       {
         "name": "Unitree H2 EDU",
@@ -164,7 +164,7 @@
         "availability": "In stock in Australia at A$59,990 including GST (Electric Scooters Australia); the developer version adds developer access and an Intel Core i7 development computer, with dexterous hands and up to a Jetson AGX Thor as options. US sellers list it at US$66,800 to US$68,900 including tariffs, and RobotHaus quotes H2 configurations at A$110,110 to A$132,880 including GST",
         "class": "Full-size developer humanoid (1.82 m, 31 DoF)",
         "source": "https://electricscootersaustralia.com.au/product/unitree-h2-edu-robotic-humanoid/",
-        "date": "2026-12-19"
+        "date": "2026-12-22"
       },
       {
         "name": "Unitree H2-X",
@@ -179,10 +179,10 @@
         "name": "EngineAI T800",
         "maker": "EngineAI",
         "priceUsd": 25000,
-        "availability": "Sold from RMB 180,000 (about US$25,000) for the basic version, which has no dexterous hands; the smart version adds an NVIDIA Orin computer and optional three-finger hands at an unlisted price, and US fight league REK has run T800s since September 2026",
+        "availability": "China launch price from RMB 180,000 (about US$25,000) for the basic version, which has no dexterous hands. EngineAI's site listed export editions at US$40,500 (basic) to US$80,800 in August 2026, including a US$63,000 Pro with seven-joint hands and developer access, but showed no prices by November",
         "class": "Full-size humanoid (1.73 m, 29 DoF without hands)",
-        "source": "https://www.humanoidsdaily.com/news/rek-starbase-spacex-holiday-party-chinese-humanoids-optimus",
-        "date": "2026-12-08"
+        "source": "https://physicalailab.io/en/engineai-t800-specs-availability-guide/",
+        "date": "2026-12-05"
       },
       {
         "name": "Unitree H1",
@@ -191,7 +191,7 @@
         "availability": "Quote",
         "class": "Full-size research humanoid",
         "source": "https://shop.unitree.com/collections/humanoid-robot",
-        "date": "2026-10-25"
+        "date": "2026-12-22"
       },
       {
         "name": "Unitree H2 Plus",
@@ -200,7 +200,7 @@
         "availability": "Listed; order through Unitree sales",
         "class": "Full-size, higher-spec",
         "source": "https://shop.unitree.com/collections/humanoid-robot",
-        "date": "2026-10-26"
+        "date": "2026-12-22"
       },
       {
         "name": "Tesla Optimus V3",
@@ -282,6 +282,15 @@
         "class": "Full-size industrial humanoid (174 cm, 59.3 kg, 2,070 TOPS, 30-second battery swaps)",
         "source": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid",
         "date": "2026-12-01"
+      },
+      {
+        "name": "X-Humanoid TianYi 3.0",
+        "maker": "Beijing Humanoid Robot Innovation Center (X-Humanoid)",
+        "priceUsd": null,
+        "availability": "Unveiled 19 Dec 2026 for factories and warehouses; price and delivery date not announced. TianYi robots already fit chips, screws and batteries into humanoids on X-Humanoid's own pilot line, but it has published no success rates and hasn't said how much is autonomous",
+        "class": "Wheeled two-armed industrial robot (11 kg per arm, 2 m reach)",
+        "source": "https://www.humanoidsdaily.com/news/x-humanoid-tianyi-robots-assemble-tiangong-3-0-tianyi-3-0-launch",
+        "date": "2026-12-21"
       },
       {
         "name": "FF All-New Futurist",

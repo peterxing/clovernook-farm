@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "note": "Added a resilience workstream (island-ready controls, separated control networks, backup comms, water, stores and spares, a secured equipment compound, a resident site manager, a community emergency role, insurance and payment continuity, and a 72-hour island test) and took the site's location and layout out of the public plan. None of the new steps is on the critical path: at today's lead times the investment decision is 23 Jul 2028 and energisation 7 Oct 2029, with operations from 11 Nov 2029.",
+  "updated": "2026-12-22",
+  "note": "Added a step for the cabins' bush fire safety authority, because since 1 July 2026 it is a separate RFS application after consent, and the DA steps now carry the Development Coordination Authority's A$1,100 fee and 28-day limit for each state referral. The GPU steps add December contract prices, server lead times and the US rule (19 Nov) that data centres must check who ultimately owns their customers; no step changed status or duration. At today's lead times the investment decision is 25 Jul 2028 and energisation 9 Oct 2029, with operations from 13 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -22,7 +22,7 @@
           "date": "May 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "dev-budget",
@@ -101,7 +101,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "pre-da",
@@ -121,7 +121,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "studies",
@@ -145,7 +145,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "da-lodge",
@@ -162,20 +162,25 @@
           "needs": [
             "cabins"
           ],
-          "detail": "Lodge one DA for the whole site. Electricity generating works worth more than A$5M are regionally significant development, decided by the Hunter and Central Coast Regional Planning Panel rather than Council. The cabins are tourist accommodation on bush fire prone land, so the DA is integrated development and needs a bush fire safety authority (a new RFS process applies from 1 July 2026)."
+          "detail": "Lodge one DA for the whole site. Electricity generating works worth more than A$5M are regionally significant development, decided by the Hunter and Central Coast Regional Planning Panel rather than Council. The cabins are tourist accommodation on bush fire prone land, so the DA is integrated development: since 1 July 2026 the Development Coordination Authority sets the bush fire terms (A$1,100 per referral), and the RFS issues the bush fire safety authority separately after consent."
         }
       ],
       "status": "todo",
       "sources": [
         {
-          "title": "NSW Planning Portal: regionally significant development (private infrastructure over A$5M)",
-          "url": "https://www.planningportal.nsw.gov.au/development-and-assessment/planning-approval-pathways/regionally-significant-development",
-          "date": "Nov 2026"
+          "title": "NSW Planning: regionally significant development (private infrastructure over A$5M; regional panels still decide where a council has no local panel)",
+          "url": "https://www.planning.nsw.gov.au/the-planning-system/development-assessment/planning-approval-pathways/regionally-significant-development",
+          "date": "6 Aug 2026"
         },
         {
           "title": "NSW RFS: issuing a bush fire safety authority for integrated development from 1 July 2026",
           "url": "https://www.rfs.nsw.gov.au/resources/publications/building-in-a-bush-fire-area/general/guidance-document-issuing-a-bush-fire-safety-authority-for-integrated-development-from-1-july-2026/Guidance-Document-Issuing-a-Bush-Fire-Safety-Authority-for-Integrated-Development.pdf",
-          "date": "2026"
+          "date": "Aug 2026"
+        },
+        {
+          "title": "NSW Planning: Development Coordination Authority timeframes and fees (A$1,100 per referral, 28 days to respond)",
+          "url": "https://www.planning.nsw.gov.au/the-planning-system/housing/development-coordination-authority/timeframes-and-fees",
+          "date": "15 Dec 2026"
         },
         {
           "title": "NSW Planning: local planning panels as at 1 March 2026 (MidCoast has none, so regionally significant DAs there still go to the regional panel)",
@@ -188,13 +193,13 @@
           "date": "24 Nov 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "da-determined",
       "stream": "approvals",
       "title": "Assessment and development consent",
-      "detail": "Public exhibition, referrals, assessment and a public panel meeting. MidCoast decides DAs faster than the NSW average (56 days against 76 in April-June 2026), but a panel-determined, integrated DA takes far longer, so allow six to nine months (planning estimate); the consent conditions set the flood, bush fire, glare and noise requirements.",
+      "detail": "Public exhibition, state referrals (the Development Coordination Authority has 28 days to respond, with the clock paused while it waits for information), assessment and a public panel meeting. MidCoast decides DAs faster than the NSW average (56 days against 76 in April-June 2026), but a panel-determined, integrated DA takes far longer, so allow six to nine months (planning estimate); the consent conditions set the flood, bush fire, glare and noise requirements.",
       "who": "Regional planning panel or MidCoast Council",
       "weeks": 30,
       "after": [
@@ -203,9 +208,14 @@
       "status": "todo",
       "sources": [
         {
-          "title": "NSW Planning Portal: regionally significant development and planning panels",
-          "url": "https://www.planningportal.nsw.gov.au/development-and-assessment/planning-approval-pathways/regionally-significant-development",
-          "date": "Nov 2026"
+          "title": "NSW Planning: regionally significant development and planning panels",
+          "url": "https://www.planning.nsw.gov.au/the-planning-system/development-assessment/planning-approval-pathways/regionally-significant-development",
+          "date": "6 Aug 2026"
+        },
+        {
+          "title": "NSW Planning: Development Coordination Authority timeframes and fees (28 days to respond, paused during requests for information)",
+          "url": "https://www.planning.nsw.gov.au/the-planning-system/housing/development-coordination-authority/timeframes-and-fees",
+          "date": "15 Dec 2026"
         },
         {
           "title": "MidCoast Council: summary of the 28 October 2026 meeting (average DA determination time 56 days, NSW average 76)",
@@ -213,7 +223,35 @@
           "date": "28 Oct 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bfsa",
+      "stream": "approvals",
+      "title": "Bush fire safety authority for the cabins",
+      "detail": "Since 1 July 2026 this is a separate application, made to the RFS after consent and before the cabins are built. Include the approved plans, show the application matches the consent, and apply within three years of consent; allow about six weeks (planning estimate).",
+      "who": "NSW Rural Fire Service",
+      "weeks": 6,
+      "after": [
+        "da-determined"
+      ],
+      "needs": [
+        "cabins"
+      ],
+      "status": "todo",
+      "sources": [
+        {
+          "title": "NSW RFS: issuing a bush fire safety authority for integrated development (apply to the RFS after consent and before carrying out the development)",
+          "url": "https://www.rfs.nsw.gov.au/resources/publications/building-in-a-bush-fire-area/general/guidance-document-issuing-a-bush-fire-safety-authority-for-integrated-development-from-1-july-2026/Guidance-Document-Issuing-a-Bush-Fire-Safety-Authority-for-Integrated-Development.pdf",
+          "date": "Aug 2026"
+        },
+        {
+          "title": "NSW RFS: when the Rural Fires Act (section 100B) requires a bush fire safety authority",
+          "url": "https://www.rfs.nsw.gov.au/__data/assets/pdf_file/0018/4617/Guidance-Document-Application-of-Section-100B-of-the-Rural-Fires-Act.pdf",
+          "date": "Aug 2026"
+        }
+      ],
+      "checked": "2026-12-22"
     },
     {
       "id": "ee-register",
@@ -349,7 +387,7 @@
       "id": "gpu-loi",
       "stream": "customers",
       "title": "GPU customers: letters of intent",
-      "detail": "Approach three to five buyers for 12-36 month reserved contracts covering at least {gpusHalf} of the {gpus} {gpuModel} GPUs at or above the plan's US${gpuPrice} per GPU-hour, starting at energisation.",
+      "detail": "Approach three to five buyers for 12-36 month reserved contracts covering at least {gpusHalf} of the {gpus} {gpuModel} GPUs at or above the plan's US${gpuPrice} per GPU-hour, starting at energisation. In December 2026, 12-month contracts were quoted at US$3.75-4.35 for an H200 and US$5.80-6.80 for a B300, and two- to five-year B300 terms at US$4.30-6.20.",
       "who": "AI companies, neoclouds and GPU marketplaces",
       "weeks": 12,
       "after": [
@@ -363,25 +401,30 @@
         {
           "title": "Bargo: B200 on-demand, reserved and spot rents",
           "url": "https://www.bargo.ai/gpu/b200",
-          "date": "19 Dec 2026"
+          "date": "21 Dec 2026"
         },
         {
           "title": "Bargo: H200 on-demand, reserved and spot rents",
           "url": "https://www.bargo.ai/gpu/h200",
-          "date": "19 Dec 2026"
+          "date": "21 Dec 2026"
+        },
+        {
+          "title": "Buildtensor: H200 and B300 contract prices, December 2026 (quotes for reserved 8-GPU nodes)",
+          "url": "https://buildtensor.co/gpu-prices/",
+          "date": "1 Dec 2026"
         },
         {
           "title": "Clovernook Farm: GPU rents used by the model (Markets tab)",
           "url": "https://peterxing.github.io/clovernook-farm/#tab=markets"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "servers-quote",
       "stream": "procurement",
       "title": "Firm server quotes",
-      "detail": "Quotes for {servers} × {gpuLabel} servers ({capex.servers} in this plan). Resellers quote HGX boards at 3-8 weeks' shipping, but complete servers take longer and Blackwell supply is allocated.",
+      "detail": "Quotes for {servers} × {gpuLabel} servers ({capex.servers} in this plan). Resellers quote HGX boards at 3-8 weeks' shipping and standard B200 and B300 servers at 8-14 weeks, or more than 20 weeks if customised. Sellers were offering discounts and faster delivery in late November 2026, so get competing quotes.",
       "who": "Server makers and resellers",
       "weeks": 6,
       "after": [
@@ -400,16 +443,26 @@
         {
           "title": "Mercatus: 8-GPU server prices and allocation",
           "url": "https://www.mercatus-ai.com/blog/b200-server-price",
-          "date": "2026"
+          "date": "16 Jul 2026"
+        },
+        {
+          "title": "Mulligan Compute: 8-GPU HGX B300 server prices (US$486k-644k) and lead times (8-14 weeks standard, more than 20 weeks custom)",
+          "url": "https://mulligancompute.com/prices/hgx-b300-server-price/",
+          "date": "21 Dec 2026"
+        },
+        {
+          "title": "Dealroom: GPU server sellers discounting and some multi-year rents down 20% or more after new US limits on Chinese customers (reporting The Information)",
+          "url": "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/",
+          "date": "30 Nov 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "gpu-contract",
       "stream": "customers",
       "title": "Sign the GPU offtake",
-      "detail": "Sign take-or-pay contracts for at least {gpusHalf} GPUs (about {gpuHoursHalf} GPU-hours a year) with a deposit, start dates tied to energisation and service levels the site can meet.",
+      "detail": "Sign take-or-pay contracts for at least {gpusHalf} GPUs (about {gpuHoursHalf} GPU-hours a year) with a deposit, start dates tied to energisation and service levels the site can meet. Record who ultimately owns each customer: since 19 November 2026 US export rules require data centres to check this, and chips need a US licence if the site gives companies headquartered in China, Macau or another arms-embargoed country more than 12 million TPP of compute (about 760 H200s or 220 B300s).",
       "who": "GPU customers",
       "weeks": 8,
       "after": [
@@ -424,9 +477,19 @@
         {
           "title": "Clovernook Farm: GPU utilisation and revenue (GPU compute tab)",
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
+        },
+        {
+          "title": "US Federal Register: Addressing Remote Access to Advanced Semiconductors (in force since 19 November 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+          "date": "19 Nov 2026"
+        },
+        {
+          "title": "Beri: the US remote access rule explained (12 million TPP is roughly 758 H200s or 222 B300s)",
+          "url": "https://www.beri.net/article/bis-remote-access-rule-ai-chips-12-million-tpp-data-center-license-singapore-malaysia-indonesia-thailand-brazil-monthly-reporting-gpu-capacity-contracts",
+          "date": "16 Nov 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "finance",
@@ -458,10 +521,10 @@
         {
           "title": "Axis Intelligence: Neocloud statistics 2026 (non-investment-grade customers add 2.25-3 points to GPU loan rates)",
           "url": "https://axis-intelligence.com/neocloud-statistics/",
-          "date": "19 Oct 2026"
+          "date": "5 Nov 2026"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-22"
     },
     {
       "id": "epc-tender",
@@ -487,12 +550,12 @@
           "date": "2026"
         },
         {
-          "title": "CSIRO GenCost 2026-27 consultation draft: battery costs down 5% and large-scale solar down 3% over the past year",
+          "title": "CSIRO GenCost 2026-27 consultation draft: battery project costs down 11-16% depending on duration, and large-scale solar down 3%, over the past year",
           "url": "https://www.csiro.au/en/research/technology-space/energy/Electricity-transition/GenCost",
           "date": "8 Dec 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "fid",
@@ -541,7 +604,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=finance"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "connection-accept",
@@ -591,13 +654,13 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=finance"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "long-lead",
       "stream": "procurement",
       "title": "Order the HV kiosk, transformer and switchgear",
-      "detail": "Distribution transformers up to 5 MVA are quoted at 8-14 months (US market, 2026), so reserve a manufacturing slot as soon as the connection offer fixes the specification; a cancellable deposit keeps energisation on time.",
+      "detail": "Distribution transformers up to 5 MVA are quoted at 8-15 months (US market, 2026), so reserve a manufacturing slot as soon as the connection offer fixes the specification; a cancellable deposit keeps energisation on time.",
       "who": "Electrical equipment suppliers",
       "weeks": 48,
       "after": [
@@ -610,9 +673,14 @@
           "title": "Nexus Compute: transformer lead times in 2026 (distribution class up to 5 MVA: 8-14 months)",
           "url": "https://www.nexuscompute.ai/insights/transformer-lead-times-2026",
           "date": "11 May 2026"
+        },
+        {
+          "title": "SourceBySpec: distribution transformer lead times in 2026 (500-5,000 kVA pad-mounted units: 40-65 weeks)",
+          "url": "https://www.sourcebyspec.com/news/distribution-transformer-lead-times-2026-kva-bands-and-procurement-reality.html",
+          "date": "8 Oct 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "battery-order",
@@ -633,7 +701,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "pv-order",
@@ -654,7 +722,7 @@
           "date": "16 Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "dc-order",
@@ -681,13 +749,13 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "servers-order",
       "stream": "procurement",
       "title": "Order the servers ({servers} × {gpuModel})",
-      "detail": "Order about 14 weeks before energisation so the servers arrive just in time: GPU prices fall every quarter and idle servers earn nothing.",
+      "detail": "Order about 14 weeks before energisation so the servers arrive just in time: GPU prices fall every quarter and idle servers earn nothing. Choose a standard configuration, as custom builds are quoted at more than 20 weeks.",
       "who": "Server maker or reseller",
       "weeks": 12,
       "after": [
@@ -710,9 +778,14 @@
           "title": "Gatewell: HGX board prices and shipping times",
           "url": "https://gatewellusa.com/ai-compute/datacenter-gpu-prices",
           "date": "13 Dec 2026"
+        },
+        {
+          "title": "Mulligan Compute: HGX B300 server lead times (8-14 weeks standard, more than 20 weeks custom)",
+          "url": "https://mulligancompute.com/prices/hgx-b300-server-price/",
+          "date": "21 Dec 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "detail-design",
@@ -731,7 +804,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=risk"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "cc",
@@ -755,12 +828,12 @@
       "status": "todo",
       "sources": [
         {
-          "title": "NSW Planning Portal",
-          "url": "https://www.planningportal.nsw.gov.au/",
+          "title": "NSW Planning: post-consent certificates (a construction certificate is needed before any building work starts)",
+          "url": "https://www.planning.nsw.gov.au/for-homeowners/post-consent-certificates",
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "pic",
@@ -811,7 +884,7 @@
           "date": "2026-27"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "egg-licence",
@@ -834,7 +907,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "site-works",
@@ -853,7 +926,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=approvals"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "pv-install",
@@ -873,7 +946,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=site"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "bess-install",
@@ -893,7 +966,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=energy"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "install-electrical",
@@ -1015,7 +1088,7 @@
         {
           "title": "Clean Energy Regulator: mid-scale solar (100 kW to 1 MW: small-scale certificates for a fixed five-year deeming period, or REGO certificates)",
           "url": "https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-renewable-energy-systems/mid-scale-solar",
-          "date": "7 Oct 2026"
+          "date": "10 Dec 2026"
         },
         {
           "title": "Clean Energy Regulator: mid-scale applications are open in the REC Registry",
@@ -1023,7 +1096,7 @@
           "date": "17 Nov 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "energy-offtake",
@@ -1074,7 +1147,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "servers-install",
@@ -1099,7 +1172,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "gpus-live",
@@ -1123,7 +1196,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=compute"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "gpu-marketplace",
@@ -1143,10 +1216,10 @@
         {
           "title": "Vast.ai: certified data center application",
           "url": "https://vast.ai/data-center-application",
-          "date": "Nov 2026"
+          "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "homestead-lease",
@@ -1169,7 +1242,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "cabins-build",
@@ -1179,7 +1252,8 @@
       "who": "Builder",
       "weeks": 26,
       "after": [
-        "cc"
+        "cc",
+        "bfsa"
       ],
       "variants": [
         {
@@ -1203,7 +1277,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "cabin-bookings",
@@ -1234,7 +1308,7 @@
           "date": "13 Oct 2026"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "cabins-open",
@@ -1258,7 +1332,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=homes"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "greenhouse-build",
@@ -1292,7 +1366,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "produce-buyers",
@@ -1325,7 +1399,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "restock",
@@ -1353,7 +1427,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=farm"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "egg-buyers",
@@ -1376,7 +1450,7 @@
           "date": "Nov 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "robot-lease",
@@ -1421,7 +1495,7 @@
           "date": "16 Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "operating",
@@ -1456,7 +1530,7 @@
           "url": "https://peterxing.github.io/clovernook-farm/#tab=overview"
         }
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "opsec",
@@ -1475,7 +1549,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "island-design",
@@ -1663,7 +1737,7 @@
           "date": "2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "community",
@@ -1688,7 +1762,7 @@
           "date": "Sep 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "continuity",
@@ -1713,7 +1787,7 @@
           "date": "11 Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-22"
     },
     {
       "id": "island-test",
