@@ -1767,5 +1767,35 @@
     "recIrr": 0.072,
     "recCapex": 23974436,
     "recRobots": 1
+  },
+  {
+    "date": "2026-12-25",
+    "usdAud": 1.534,
+    "gpuAsk": {
+      "B300": 9.375,
+      "B200": 7.501,
+      "H200": 3.534,
+      "RTXPRO6000": 1.402,
+      "L40S": 0.467
+    },
+    "gpuPrice": {
+      "B300": 6.13,
+      "B200": 4.29,
+      "H200": 3.59,
+      "RTXPRO6000": 2,
+      "L40S": 0.75
+    },
+    "nem30": 99.37,
+    "lgc": 7.25,
+    "moduleUsdPerW": 0.112,
+    "eyci": 939,
+    "ntli": 1150,
+    "fpi": 132,
+    "robotUsd": 48000,
+    "unitreeH2": 29900,
+    "recNpv": -1343495,
+    "recIrr": 0.0718,
+    "recCapex": 23902436,
+    "recRobots": 1
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-23T21:08:02.490Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T21:07:11.847Z",
   "evaluations": 573,
-  "ms": 1157,
+  "ms": 1128,
   "options": {
     "objective": "npv",
     "capexBudget": 25000000,
@@ -55,10 +55,10 @@
     "robots.acquisition": "lease"
   },
   "metrics": {
-    "npv": -1315768,
-    "irr": 0.072,
-    "capex": 23974436,
-    "ebitda1": 6561140,
+    "npv": -1343495,
+    "irr": 0.0718,
+    "capex": 23902436,
+    "ebitda1": 6529266,
     "kwdc": 1077,
     "bessKwh": 1000,
     "gpus": 128,
