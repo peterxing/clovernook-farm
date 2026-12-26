@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:09:09.349Z",
+  "updated": "2026-12-26T19:57:53.788Z",
   "fx": {
     "ok": true,
     "usdAud": 1.534,
@@ -12,14 +12,10 @@
     "ok": true,
     "models": {
       "B300": {
-        "p25": 8.128,
-        "median": 8.76,
-        "n": 43,
+        "p25": 8.751,
+        "median": 8.755,
+        "n": 57,
         "hist": [
-          {
-            "date": "2026-12-13",
-            "p25": 9.95
-          },
           {
             "date": "2026-12-14",
             "p25": 10.001
@@ -71,21 +67,21 @@
           {
             "date": "2026-12-26",
             "p25": 8.128
+          },
+          {
+            "date": "2026-12-27",
+            "p25": 8.751
           }
         ],
         "p25s": 8.751,
-        "ratio": 0.8961,
+        "ratio": 0.8805,
         "anchorKey": "6.5|9.939"
       },
       "B200": {
-        "p25": 7.502,
-        "median": 7.611,
-        "n": 36,
+        "p25": 7.501,
+        "median": 7.753,
+        "n": 29,
         "hist": [
-          {
-            "date": "2026-12-13",
-            "p25": 7.501
-          },
           {
             "date": "2026-12-14",
             "p25": 8.688
@@ -137,6 +133,10 @@
           {
             "date": "2026-12-26",
             "p25": 7.502
+          },
+          {
+            "date": "2026-12-27",
+            "p25": 7.501
           }
         ],
         "p25s": 7.501,
@@ -144,14 +144,10 @@
         "anchorKey": "5|8.75"
       },
       "H200": {
-        "p25": 3.468,
-        "median": 3.734,
-        "n": 85,
+        "p25": 3.344,
+        "median": 3.604,
+        "n": 75,
         "hist": [
-          {
-            "date": "2026-12-13",
-            "p25": 3.897
-          },
           {
             "date": "2026-12-14",
             "p25": 3.934
@@ -203,21 +199,21 @@
           {
             "date": "2026-12-26",
             "p25": 3.468
+          },
+          {
+            "date": "2026-12-27",
+            "p25": 3.344
           }
         ],
-        "p25s": 3.472,
-        "ratio": 0.9293,
+        "p25s": 3.469,
+        "ratio": 0.9285,
         "anchorKey": "3.8|3.736"
       },
       "RTXPRO6000": {
-        "p25": 1.403,
-        "median": 1.494,
-        "n": 119,
+        "p25": 1.38,
+        "median": 1.535,
+        "n": 118,
         "hist": [
-          {
-            "date": "2026-12-13",
-            "p25": 1.397
-          },
           {
             "date": "2026-12-14",
             "p25": 1.467
@@ -269,21 +265,21 @@
           {
             "date": "2026-12-26",
             "p25": 1.403
+          },
+          {
+            "date": "2026-12-27",
+            "p25": 1.38
           }
         ],
-        "p25s": 1.402,
-        "ratio": 1.051,
+        "p25s": 1.401,
+        "ratio": 1.0502,
         "anchorKey": "1.9|1.334"
       },
       "L40S": {
-        "p25": 0.467,
-        "median": 0.641,
-        "n": 20,
+        "p25": 0.641,
+        "median": 0.734,
+        "n": 30,
         "hist": [
-          {
-            "date": "2026-12-13",
-            "p25": 0.601
-          },
           {
             "date": "2026-12-14",
             "p25": 0.601
@@ -335,6 +331,10 @@
           {
             "date": "2026-12-26",
             "p25": 0.467
+          },
+          {
+            "date": "2026-12-27",
+            "p25": 0.641
           }
         ],
         "p25s": 0.467,
@@ -342,14 +342,14 @@
         "anchorKey": "0.75|0.467"
       }
     },
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "source": "Vast.ai marketplace, rentable on-demand offers (US$/GPU-hr; 7-day median of the lower quartile, ≥8 offers)",
     "url": "https://vast.ai/pricing"
   },
   "solarModule": {
     "ok": true,
     "usdPerW": 0.112,
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "source": "InfoLink spot price, TOPCon module (USD/W, average)",
     "url": "https://www.infolink-group.com/spot-price/en/"
   },
@@ -426,7 +426,7 @@
       "priceUsd": 20000,
       "monthlyUsd": 499
     },
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "source": "Unitree store and 1X order page (list prices, US$)",
     "url": "https://shop.unitree.com/collections/humanoid-robot"
   },
@@ -442,11 +442,11 @@
   },
   "nem": {
     "ok": true,
-    "mean30": 98.09,
-    "mean365": 81.82,
-    "negShare365": 0.0423,
-    "through": "2026-12-25",
-    "date": "2026-12-25",
+    "mean30": 95.87,
+    "mean365": 81.85,
+    "negShare365": 0.043,
+    "through": "2026-12-26",
+    "date": "2026-12-26",
     "source": "AEMO NSW1 5-minute prices",
     "url": "https://aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem/aggregated-data"
   }
