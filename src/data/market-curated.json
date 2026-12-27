@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22",
-  "note": "No price inputs changed today: Buildtensor's December quotes for 12-month contracts (US$3.75-4.35 for an H200, US$5.80-6.80 for a B300) support the GPU anchors, Unitree's H2 prices held, and the robot list adds X-Humanoid's TianYi 3.0, unveiled on 19 Dec without a price. The recommended plan is worth less than on 20 Dec because Vast.ai's H200 asks fell about 8%; Ornn's traded H200, B200 and B300 rents are 11-15% lower than a month ago, a slide The Information links to new US limits on Chinese customers.",
+  "updated": "2026-12-28",
+  "note": "No price inputs changed today, but the model's B200 and B300 rents (US$4.29 and US$5.44 an hour) have fallen below the range that two independent trackers each show, so both will be reset if that's still true on 4 January. The robot list adds UBTECH's 5,000th industrial humanoid and Figure's 400-robot training hall; neither comes with a price or a sale date.",
   "gpu": {
     "B300": {
       "anchorUsdPerHr": 6.5,
       "serverUsd": 600000,
-      "reference": "US$10.10 on demand at neoclouds, US$6.45 on marketplaces and spot (Compute Terminal, 21 Dec); 12-month contracts US$5.80-6.80 (Buildtensor, Dec)",
+      "reference": "US$9.50 on demand, US$6.36 spot and US$5.59-6.95 on 36- and 12-month terms (GetDeploying via Nexus Compute, 23 Dec); US$6.17 spot and US$7.94 on 12 months (Every Megawatt, 25 Dec)",
       "source": {
         "title": "Mulligan Compute: 8-GPU HGX B300 servers listed at US$486k-644k",
         "url": "https://mulligancompute.com/prices/hgx-b300-server-price/",
@@ -16,18 +16,18 @@
     "B200": {
       "anchorUsdPerHr": 5,
       "serverUsd": 450000,
-      "reference": "US$8.50 on-demand, US$5.11 reserved, US$5.01 spot (57 providers)",
+      "reference": "US$8.50 on-demand, US$5.10 reserved, US$4.65 spot (57 providers)",
       "source": {
         "title": "Bargo B200 tracker",
         "url": "https://www.bargo.ai/gpu/b200",
-        "date": "21 Dec 2026"
+        "date": "27 Dec 2026"
       },
       "vastAnchorP25": 8.75
     },
     "H200": {
       "anchorUsdPerHr": 3.8,
       "serverUsd": 370000,
-      "reference": "US$4.59 on-demand, US$3.84 reserved, US$3.43 spot (Bargo, 63 providers, 21 Dec); 12-month contracts US$3.75-4.35 (Buildtensor, Dec)",
+      "reference": "US$4.62 on-demand, US$3.84 reserved, US$3.19 spot (Bargo, 65 providers, 27 Dec); 12-month contracts US$3.75-4.35 (Buildtensor, Dec)",
       "source": {
         "title": "Mercatus: 8x H200 server ~US$370k (Dihuni lists one with 2 TB of memory at US$365k, 22 Dec 2026)",
         "url": "https://www.mercatus-ai.com/blog/h200-server-price",
@@ -38,7 +38,7 @@
     "RTXPRO6000": {
       "anchorUsdPerHr": 1.9,
       "serverUsd": 225000,
-      "reference": "US$1.60-2.19 mainstream, median ~US$2.19",
+      "reference": "US$1.94 in secured clouds, US$1.66 in community clouds (GPU.ai, 27 Dec)",
       "source": {
         "title": "GPU.ai price index; Gatewell card pricing ~US$20k",
         "url": "https://gatewellusa.com/ai-compute/datacenter-gpu-prices",
@@ -215,10 +215,10 @@
         "name": "Figure 03",
         "maker": "Figure AI",
         "priceUsd": null,
-        "availability": "Not for sale; business customers only (BMW, Catalyst Brands); 1,000th unit built July 2026",
+        "availability": "Not for sale; business customers only (BMW, Catalyst Brands). The 1,000th was built in July 2026, and since 22 Dec Figure has run 400 of them in a research hall, loading dishwashers on their own to train its models",
         "class": "Full-size general purpose",
-        "source": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
-        "date": "2026-11-03"
+        "source": "https://www.indiatoday.in/technology/news/story/figure-ai-unveils-the-loop-where-400-humanoid-robots-train-in-5-minute-cycles-3067486-2026-12-23",
+        "date": "2026-12-23"
       },
       {
         "name": "Agility Digit 5",
@@ -278,10 +278,10 @@
         "name": "UBTECH Walker S3",
         "maker": "UBTECH",
         "priceUsd": null,
-        "availability": "Unveiled 29 Nov 2026; price, ship date and customers not announced",
+        "availability": "In production: one was UBTECH's 5,000th industrial humanoid (a count that includes wheeled models), built on 26 Dec 2026, a year after its 1,000th. Price and customers not announced",
         "class": "Full-size industrial humanoid (174 cm, 59.3 kg, 2,070 TOPS, 30-second battery swaps)",
-        "source": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid",
-        "date": "2026-12-01"
+        "source": "https://robotsbeat.com/ubtech-5000-industrial-humanoid-robots-walker-s3/",
+        "date": "2026-12-27"
       },
       {
         "name": "X-Humanoid TianYi 3.0",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "note": "Added a step for the cabins' bush fire safety authority, because since 1 July 2026 it is a separate RFS application after consent, and the DA steps now carry the Development Coordination Authority's A$1,100 fee and 28-day limit for each state referral. The GPU steps add December contract prices, server lead times and the US rule (19 Nov) that data centres must check who ultimately owns their customers; no step changed status or duration. At today's lead times the investment decision is 25 Jul 2028 and energisation 9 Oct 2029, with operations from 13 Nov 2029.",
+  "updated": "2026-12-28",
+  "note": "Ask Council first whether the GPU hall is allowed: NSW classes data centres as a type of industry, and the draft MidCoast LEP, expected in mid-2027, bans industries on rural land. A December battery approval in the same council area supports the six to nine months allowed for consent, so no step changed duration; at today's lead times energisation is 15 Oct 2029, with operations from 19 Nov 2029.",
   "startDate": null,
   "steps": [
     {
@@ -113,15 +113,33 @@
       "after": [
         "concept"
       ],
+      "variants": [
+        {
+          "needs": [
+            "compute"
+          ],
+          "detail": "Don't wait for this meeting to ask whether the GPU hall is allowed: use Council's free planning enquiry before paying for surveys. NSW rules class a data centre as a type of industry, and the draft MidCoast LEP, expected in mid-2027, bans industries on rural land, though a DA lodged before it starts is decided under the current LEP. Then request the meeting (A$625 including GST). Meetings run on Tuesdays at 9, 10 or 11 am and formal minutes follow within 21 days. Bring a statement comparing the proposal with the LEP and DCP, a site plan, concept plans and the capital investment value."
+        }
+      ],
       "status": "todo",
       "sources": [
         {
           "title": "MidCoast Council: pre-lodgement meetings",
           "url": "https://www.midcoast.nsw.gov.au/Development/Industry/Pre-lodgement-meetings",
           "date": "Dec 2026"
+        },
+        {
+          "title": "MidCoast Council: draft MidCoast LEP, endorsed 26 February 2025 and now with the NSW Government (industries banned in zones RU1, RU2 and RU4; clause 1.8A keeps earlier DAs under the old plan)",
+          "url": "https://haveyoursay.midcoast.nsw.gov.au/download_file/3908/1037",
+          "date": "17 Feb 2025"
+        },
+        {
+          "title": "NSW Planning: data centres are a type of high-technology industry, which state policy allows in business and industrial zones",
+          "url": "https://www.planning.nsw.gov.au/the-planning-system/planning-reforms/ssd-warehouses-and-data-centres",
+          "date": "4 May 2023"
         }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "studies",
@@ -199,7 +217,7 @@
       "id": "da-determined",
       "stream": "approvals",
       "title": "Assessment and development consent",
-      "detail": "Public exhibition, state referrals (the Development Coordination Authority has 28 days to respond, with the clock paused while it waits for information), assessment and a public panel meeting. MidCoast decides DAs faster than the NSW average (56 days against 76 in April-June 2026), but a panel-determined, integrated DA takes far longer, so allow six to nine months (planning estimate); the consent conditions set the flood, bush fire, glare and noise requirements.",
+      "detail": "Public exhibition, state referrals (the Development Coordination Authority has 28 days to respond, with the clock paused while it waits for information), assessment and a public panel meeting. MidCoast decides DAs faster than the NSW average (56 days against 76 in April-June 2026), but a panel-determined, integrated DA takes far longer, so allow six to nine months: an A$8.8M battery in the same council area reached the regional panel 30 weeks after lodgement, then took nine more because the panel wanted an initial fire incident management plan and decommissioning strategy, so lodge both with the DA. The consent conditions set the flood, bush fire, glare and noise requirements.",
       "who": "Regional planning panel or MidCoast Council",
       "weeks": 30,
       "after": [
@@ -221,9 +239,14 @@
           "title": "MidCoast Council: summary of the 28 October 2026 meeting (average DA determination time 56 days, NSW average 76)",
           "url": "https://www.midcoast.nsw.gov.au/Your-Council/Council-meetings/Council-meeting-summary/Summary-Council-meeting-28-October-2026",
           "date": "28 Oct 2026"
+        },
+        {
+          "title": "NSW Planning Portal: Wards River battery DA (DA2026/0256, MidCoast, A$8.8M), lodged 16 March, deferred 13 October and approved 16 December 2026",
+          "url": "https://www.planningportal.nsw.gov.au/planning-panel/battery-energy-storage-system-wards-river",
+          "date": "16 Dec 2026"
         }
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "bfsa",
@@ -297,7 +320,7 @@
           "date": "Dec 2026"
         }
       ],
-      "checked": "2026-12-20"
+      "checked": "2026-12-28"
     },
     {
       "id": "ee-investigation",
@@ -686,7 +709,7 @@
       "id": "battery-order",
       "stream": "procurement",
       "title": "Battery supply ({bessKw} / {bessKwh})",
-      "detail": "Containerised LFP: 12-26 weeks of factory build, 4-9 weeks of shipping and 4-6 weeks of heavy-haul permits, so 5-8 months from order to pad.",
+      "detail": "Containerised LFP: 12-26 weeks of factory build, 4-9 weeks of shipping and 4-6 weeks of heavy-haul permits, so 5-8 months from order to pad. NSW takes about 30-40% off business batteries of 20 kWh to 30 MWh when new solar goes in within 90 days, but not at data centres, so check whether a GPU hall rules the site out, and sign the paperwork before installation starts.",
       "who": "Battery maker, through the EPC contractor",
       "weeks": 30,
       "after": [
@@ -699,6 +722,11 @@
           "title": "SourceBySpec: BESS container lead times in 2026",
           "url": "https://www.sourcebyspec.com/news/bess-container-lead-times-in-2026-factory-ocean-and-last-mile-breakdown.html",
           "date": "Sep 2026"
+        },
+        {
+          "title": "NSW Government: batteries for businesses incentive (from 1 September 2026, no closing date; data centres excluded)",
+          "url": "https://www.energy.nsw.gov.au/business-and-industry/programs-grants-and-schemes/business-equipment/batteries-businesses-incentive",
+          "date": "Dec 2026"
         }
       ],
       "checked": "2026-12-22"
